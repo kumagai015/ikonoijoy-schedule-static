@@ -1,0 +1,649 @@
+{
+    "1": {
+        "year": 2026,
+        "month": 12,
+        "date": "1",
+        "weekday": "火",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "光文社「FLASH」※瀧脇笙古",
+                "url": "https://equal-love.jp/schedule/detail/12511"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "TBS系「ラヴィット！」※齋藤樹愛羅",
+                "url": "https://equal-love.jp/schedule/detail/12495"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "「音楽ナタリー」※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4169"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "SHOWROOM「火曜はじょ〜いドン！」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/2763"
+            }
+        ]
+    },
+    "2": {
+        "year": 2026,
+        "month": 12,
+        "date": "2",
+        "weekday": "水",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "フジテレビ系列「2026 FNS歌謡祭 第1夜」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12386"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7390"
+            },
+            {
+                "group": "not_equal",
+                "category": "リリース",
+                "title": "【発売日】「≠ME 7th ANNIVERSARY PREMIUM CONCERT」映像作品",
+                "url": "https://not-equal-me.jp/schedule/detail/8096"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
+                "url": "https://not-equal-me.jp/schedule/detail/6287"
+            }
+        ]
+    },
+    "3": {
+        "year": 2026,
+        "month": 12,
+        "date": "3",
+        "weekday": "木",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "TBS系「ニンゲン観察バラエティ モニタリング」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/8282"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#2 ※鈴木瞳美",
+                "url": "https://not-equal-me.jp/schedule/detail/8275"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "dazzlin × 谷崎早耶コラボレーションアイテム発売記念インスタライブ※谷崎早耶",
+                "url": "https://not-equal-me.jp/schedule/detail/8271"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "フジテレビ「くりぃむトーク！超体験!?グランプリ」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/8120"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "ニッポン放送「日清製粉ウェルナ presents ≠ME 蟹沢萌子のごほうびラジオ」",
+                "url": "https://not-equal-me.jp/schedule/detail/7774"
+            }
+        ]
+    },
+    "4": {
+        "year": 2026,
+        "month": 12,
+        "date": "4",
+        "weekday": "金",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "Artistspoken「イマフレランチ」※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/10749"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "テレビ朝日「ラブ!!Jリーグ」　※大場花菜、山本杏奈",
+                "url": "https://equal-love.jp/schedule/detail/12472"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7581"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "KNBテレビ「ワンエフ」※≠ME",
+                "url": "https://not-equal-me.jp/schedule/detail/8373"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
+                "url": "https://not-equal-me.jp/schedule/detail/6565"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "「ENCOUNT」※天野香乃愛、江角怜音、大信田美月、髙橋舞、藤沢莉子、村山結香",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4185"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/2825"
+            }
+        ]
+    },
+    "5": {
+        "year": 2026,
+        "month": 12,
+        "date": "5",
+        "weekday": "土",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "TBS系「夜明けのラヴィット！」※齋藤樹愛羅",
+                "url": "https://equal-love.jp/schedule/detail/12496"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
+                "url": "https://not-equal-me.jp/schedule/detail/7872"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+                "url": "https://not-equal-me.jp/schedule/detail/6496"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "TOKYO MX「音ボケPOPS」※天野香乃愛、市原愛弓、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4158"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4058"
+            }
+        ]
+    },
+    "6": {
+        "year": 2026,
+        "month": 12,
+        "date": "6",
+        "weekday": "日",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
+                "url": "https://not-equal-me.jp/schedule/detail/6370"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "BS-TBS「SASUKEアイドル予選会2026 激闘の舞台裏完全密着SP」※大信田美月、小澤愛実",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4119"
+            }
+        ]
+    },
+    "7": {
+        "year": 2026,
+        "month": 12,
+        "date": "7",
+        "weekday": "月",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "ニッポン放送「＝LOVEのイコラフ」",
+                "url": "https://equal-love.jp/schedule/detail/10454"
+            }
+        ]
+    },
+    "8": {
+        "year": 2026,
+        "month": 12,
+        "date": "8",
+        "weekday": "火",
+        "events": [
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "SHOWROOM「火曜はじょ〜いドン！」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/2764"
+            }
+        ]
+    },
+    "9": {
+        "year": 2026,
+        "month": 12,
+        "date": "9",
+        "weekday": "水",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
+                "url": "https://not-equal-me.jp/schedule/detail/8113"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4140"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "関西テレビ「ピーチケパーチケ」 ※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4180"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "TBSラジオ「こねくと」※市原愛弓、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4182"
+            }
+        ]
+    },
+    "10": {
+        "year": 2026,
+        "month": 12,
+        "date": "10",
+        "weekday": "木",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "SHOWROOM『＝LOVE 山本杏奈の「教えて、花便り」』",
+                "url": "https://equal-love.jp/schedule/detail/10506"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "SHOWROOM　＝LOVE 山本杏奈の「教えて、花便り」※大信田美月",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4178"
+            }
+        ]
+    },
+    "11": {
+        "year": 2026,
+        "month": 12,
+        "date": "11",
+        "weekday": "金",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "Artistspoken「イマフレランチ」※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/10750"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#4※野口衣織",
+                "url": "https://equal-love.jp/schedule/detail/12501"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/2826"
+            }
+        ]
+    },
+    "12": {
+        "year": 2026,
+        "month": 12,
+        "date": "12",
+        "weekday": "土",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "テレビ東京「出没！アド街ック天国」※瀧脇笙古",
+                "url": "https://equal-love.jp/schedule/detail/12505"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+                "url": "https://not-equal-me.jp/schedule/detail/6497"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "握手会",
+                "title": "≒JOY 6thシングル発売記念 ツーショット撮影会",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4048"
+            }
+        ]
+    },
+    "13": {
+        "year": 2026,
+        "month": 12,
+        "date": "13",
+        "weekday": "日",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
+                "url": "https://not-equal-me.jp/schedule/detail/6371"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "握手会",
+                "title": "≒JOY 6thシングル発売記念 オンライン個別お話し会",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/3978"
+            }
+        ]
+    },
+    "14": {
+        "year": 2026,
+        "month": 12,
+        "date": "14",
+        "weekday": "月",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "ニッポン放送「＝LOVEのイコラフ」",
+                "url": "https://equal-love.jp/schedule/detail/10455"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」 ※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12507"
+            }
+        ]
+    },
+    "15": {
+        "year": 2026,
+        "month": 12,
+        "date": "15",
+        "weekday": "火",
+        "events": [
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "SHOWROOM「火曜はじょ〜いドン！」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/2765"
+            }
+        ]
+    },
+    "16": {
+        "year": 2026,
+        "month": 12,
+        "date": "16",
+        "weekday": "水",
+        "events": []
+    },
+    "17": {
+        "year": 2026,
+        "month": 12,
+        "date": "17",
+        "weekday": "木",
+        "events": []
+    },
+    "18": {
+        "year": 2026,
+        "month": 12,
+        "date": "18",
+        "weekday": "金",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "Artistspoken「イマフレランチ」※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/10751"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/2827"
+            }
+        ]
+    },
+    "19": {
+        "year": 2026,
+        "month": 12,
+        "date": "19",
+        "weekday": "土",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "AT-X「マヂラブ・野口衣織のマヂでラブになるTV」#5※野口衣織",
+                "url": "https://equal-love.jp/schedule/detail/12398"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+                "url": "https://not-equal-me.jp/schedule/detail/6498"
+            }
+        ]
+    },
+    "20": {
+        "year": 2026,
+        "month": 12,
+        "date": "20",
+        "weekday": "日",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
+                "url": "https://not-equal-me.jp/schedule/detail/6372"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "TBSチャンネル1「SASUKEアイドル予選会2026完全版」※大信田美月、小澤愛実",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4121"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "握手会",
+                "title": "≒JOY 6thシングル発売記念 オンライン個別お話し会",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/3979"
+            }
+        ]
+    },
+    "21": {
+        "year": 2026,
+        "month": 12,
+        "date": "21",
+        "weekday": "月",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "ニッポン放送「＝LOVEのイコラフ」",
+                "url": "https://equal-love.jp/schedule/detail/10456"
+            }
+        ]
+    },
+    "22": {
+        "year": 2026,
+        "month": 12,
+        "date": "22",
+        "weekday": "火",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "小学館「美的 2027年2月号」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12393"
+            }
+        ]
+    },
+    "23": {
+        "year": 2026,
+        "month": 12,
+        "date": "23",
+        "weekday": "水",
+        "events": [
+            {
+                "group": "equal",
+                "category": "リリース",
+                "title": "【発売日】＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」 映像商品",
+                "url": "https://equal-love.jp/schedule/detail/12282"
+            }
+        ]
+    },
+    "24": {
+        "year": 2026,
+        "month": 12,
+        "date": "24",
+        "weekday": "木",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "ライブ/イベント",
+                "title": "「≠ME GRAND CONCERT」東京都・TOYOTA ARENA TOKYO",
+                "url": "https://not-equal-me.jp/schedule/detail/8030"
+            }
+        ]
+    },
+    "25": {
+        "year": 2026,
+        "month": 12,
+        "date": "25",
+        "weekday": "金",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12503"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "Artistspoken「イマフレランチ」※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/10752"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/2828"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "ライブ/イベント",
+                "title": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」東京都・TOYOTA ARENA TOKYO",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/3823"
+            }
+        ]
+    },
+    "26": {
+        "year": 2026,
+        "month": 12,
+        "date": "26",
+        "weekday": "土",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+                "url": "https://not-equal-me.jp/schedule/detail/6499"
+            }
+        ]
+    },
+    "27": {
+        "year": 2026,
+        "month": 12,
+        "date": "27",
+        "weekday": "日",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
+                "url": "https://not-equal-me.jp/schedule/detail/6373"
+            }
+        ]
+    },
+    "28": {
+        "year": 2026,
+        "month": 12,
+        "date": "28",
+        "weekday": "月",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "ニッポン放送「＝LOVEのイコラフ」",
+                "url": "https://equal-love.jp/schedule/detail/10457"
+            }
+        ]
+    },
+    "29": {
+        "year": 2026,
+        "month": 12,
+        "date": "29",
+        "weekday": "火",
+        "events": []
+    },
+    "30": {
+        "year": 2026,
+        "month": 12,
+        "date": "30",
+        "weekday": "水",
+        "events": [
+            {
+                "group": "nearly_equal",
+                "category": "ライブ/イベント",
+                "title": "「COUNTDOWN JAPAN 26/27」※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4080"
+            }
+        ]
+    },
+    "31": {
+        "year": 2026,
+        "month": 12,
+        "date": "31",
+        "weekday": "木",
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "NHK「第77回NHK紅白歌合戦」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12409"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "ライブ/イベント",
+                "title": "「第10回 ももいろ歌合戦」※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4195"
+            }
+        ]
+    }
+}

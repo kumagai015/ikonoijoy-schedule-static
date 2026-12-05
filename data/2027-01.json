@@ -1,0 +1,267 @@
+{
+    "1": {
+        "year": 2027,
+        "month": 1,
+        "date": "1",
+        "weekday": "金",
+        "events": []
+    },
+    "2": {
+        "year": 2027,
+        "month": 1,
+        "date": "2",
+        "weekday": "土",
+        "events": []
+    },
+    "3": {
+        "year": 2027,
+        "month": 1,
+        "date": "3",
+        "weekday": "日",
+        "events": []
+    },
+    "4": {
+        "year": 2027,
+        "month": 1,
+        "date": "4",
+        "weekday": "月",
+        "events": []
+    },
+    "5": {
+        "year": 2027,
+        "month": 1,
+        "date": "5",
+        "weekday": "火",
+        "events": []
+    },
+    "6": {
+        "year": 2027,
+        "month": 1,
+        "date": "6",
+        "weekday": "水",
+        "events": []
+    },
+    "7": {
+        "year": 2027,
+        "month": 1,
+        "date": "7",
+        "weekday": "木",
+        "events": []
+    },
+    "8": {
+        "year": 2027,
+        "month": 1,
+        "date": "8",
+        "weekday": "金",
+        "events": []
+    },
+    "9": {
+        "year": 2027,
+        "month": 1,
+        "date": "9",
+        "weekday": "土",
+        "events": []
+    },
+    "10": {
+        "year": 2027,
+        "month": 1,
+        "date": "10",
+        "weekday": "日",
+        "events": [
+            {
+                "group": "equal",
+                "category": "ライブ/イベント",
+                "title": "TVアニメ『ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ』キャスト舞台挨拶付き先行上映会※野口衣織",
+                "url": "https://equal-love.jp/schedule/detail/12390"
+            }
+        ]
+    },
+    "11": {
+        "year": 2027,
+        "month": 1,
+        "date": "11",
+        "weekday": "月",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "握手会",
+                "title": "≠ME 7th ANNIVERSARY PREMIUM CONCERTノイミー盤発売記念「スペシャルツーショット撮影会」＆「≠MEオリジナルポストカードサイン会」",
+                "url": "https://not-equal-me.jp/schedule/detail/8026"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "握手会",
+                "title": "≒JOY 6thシングル発売記念 個別お話し会",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4045"
+            }
+        ]
+    },
+    "12": {
+        "year": 2027,
+        "month": 1,
+        "date": "12",
+        "weekday": "火",
+        "events": []
+    },
+    "13": {
+        "year": 2027,
+        "month": 1,
+        "date": "13",
+        "weekday": "水",
+        "events": []
+    },
+    "14": {
+        "year": 2027,
+        "month": 1,
+        "date": "14",
+        "weekday": "木",
+        "events": []
+    },
+    "15": {
+        "year": 2027,
+        "month": 1,
+        "date": "15",
+        "weekday": "金",
+        "events": []
+    },
+    "16": {
+        "year": 2027,
+        "month": 1,
+        "date": "16",
+        "weekday": "土",
+        "events": []
+    },
+    "17": {
+        "year": 2027,
+        "month": 1,
+        "date": "17",
+        "weekday": "日",
+        "events": []
+    },
+    "18": {
+        "year": 2027,
+        "month": 1,
+        "date": "18",
+        "weekday": "月",
+        "events": []
+    },
+    "19": {
+        "year": 2027,
+        "month": 1,
+        "date": "19",
+        "weekday": "火",
+        "events": [
+            {
+                "group": "equal",
+                "category": "ライブ/イベント",
+                "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」東京都・東京ドーム",
+                "url": "https://equal-love.jp/schedule/detail/11617"
+            }
+        ]
+    },
+    "20": {
+        "year": 2027,
+        "month": 1,
+        "date": "20",
+        "weekday": "水",
+        "events": [
+            {
+                "group": "equal",
+                "category": "ライブ/イベント",
+                "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」 東京都・東京ドーム",
+                "url": "https://equal-love.jp/schedule/detail/11618"
+            }
+        ]
+    },
+    "21": {
+        "year": 2027,
+        "month": 1,
+        "date": "21",
+        "weekday": "木",
+        "events": []
+    },
+    "22": {
+        "year": 2027,
+        "month": 1,
+        "date": "22",
+        "weekday": "金",
+        "events": []
+    },
+    "23": {
+        "year": 2027,
+        "month": 1,
+        "date": "23",
+        "weekday": "土",
+        "events": []
+    },
+    "24": {
+        "year": 2027,
+        "month": 1,
+        "date": "24",
+        "weekday": "日",
+        "events": [
+            {
+                "group": "nearly_equal",
+                "category": "握手会",
+                "title": "≒JOY 6thシングル発売記念 オンライン個別お話し会",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/3980"
+            }
+        ]
+    },
+    "25": {
+        "year": 2027,
+        "month": 1,
+        "date": "25",
+        "weekday": "月",
+        "events": []
+    },
+    "26": {
+        "year": 2027,
+        "month": 1,
+        "date": "26",
+        "weekday": "火",
+        "events": []
+    },
+    "27": {
+        "year": 2027,
+        "month": 1,
+        "date": "27",
+        "weekday": "水",
+        "events": []
+    },
+    "28": {
+        "year": 2027,
+        "month": 1,
+        "date": "28",
+        "weekday": "木",
+        "events": []
+    },
+    "29": {
+        "year": 2027,
+        "month": 1,
+        "date": "29",
+        "weekday": "金",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "「シャインポスト　ひまわりシンフォニー　ドラマＣＤ　Vol.１」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7752"
+            }
+        ]
+    },
+    "30": {
+        "year": 2027,
+        "month": 1,
+        "date": "30",
+        "weekday": "土",
+        "events": []
+    },
+    "31": {
+        "year": 2027,
+        "month": 1,
+        "date": "31",
+        "weekday": "日",
+        "events": []
+    }
+}

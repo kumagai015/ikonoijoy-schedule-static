@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="＝LOVE・≠ME・≒JOYの公式スケジュールをまとめて確認。グループ・カテゴリで絞り込める月間カレンダーです。">
+    <meta name="theme-color" content="#ffffff">
+    <title>イコノイジョイ スケジュール</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/schedule.css') }}">
+    <script src="{{ url_for('static', filename='js/schedule.js') }}" defer></script>
+</head>
+<body class="schedule-app">
+{% set year = next_year - (1 if next_month == 1 else 0) %}
+{% set month = 12 if next_month == 1 else next_month - 1 %}
+{% set leap_year = year % 4 == 0 and (year % 100 != 0 or year % 400 == 0) %}
+{% set day_count = [31, 29 if leap_year else 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][month - 1] %}
+{# 参考テンプレートのグレゴリオ暦の計算を流用。0=日曜日。 #}
+{% set calendar_year = year - (1 if month < 3 else 0) %}
+{% set first_weekday = (calendar_year + calendar_year // 4 - calendar_year // 100 + calendar_year // 400 + [0, 3, 2, 5, 0, 3, 5, 1, 4, 6, 2, 4][month - 1] + 1) % 7 %}
+{% set weekdays = ['日', '月', '火', '水', '木', '金', '土'] %}
+{% set groups = {'equal': '＝LOVE', 'not_equal': '≠ME', 'nearly_equal': '≒JOY'} %}
+{% set days = namespace(by_date={}) %}
+{# schedules は日付をキーとする辞書。文字列・整数の日付を整数へ統一する。 #}
+{% for schedule in schedules.values() %}
+    {% if schedule.date and 1 <= schedule.date|int <= day_count %}
+        {% set _ = days.by_date.update({schedule.date|int: schedule}) %}
+    {% endif %}
+{% endfor %}
+{% set totals = namespace(events=0, categories=[]) %}
+{% for schedule in days.by_date.values() %}
+    {% set totals.events = totals.events + schedule.events|length %}
+    {% for event in schedule.events %}
+        {% if event.category not in totals.categories %}{% set _ = totals.categories.append(event.category) %}{% endif %}
+    {% endfor %}
+{% endfor %}
+<a class="skip-link" href="#main-content">スケジュールへ移動</a>
+<header class="site-header">
+    <div class="page-container header-inner">
+        <a class="site-brand" href="{{ url_for('schedule') }}" aria-label="イコノイジョイ スケジュール・今月へ">
+            <span class="brand-symbols" aria-hidden="true"><span data-group="equal">＝</span><span data-group="not_equal">≠</span><span data-group="nearly_equal">≒</span></span>
+            <span class="brand-text">イコノイジョイ<span lang="en">SCHEDULE</span></span>
+        </a>
+        <p class="header-caption">3グループの予定を、ひとつに。</p>
+        <span class="header-groups" aria-label="対象グループ"><span data-group="equal">＝LOVE</span><span data-group="not_equal">≠ME</span><span data-group="nearly_equal">≒JOY</span></span>
+    </div>
+</header>
+<main class="page-container schedule-page" id="main-content" data-year="{{ year }}" data-month="{{ month }}">
+    <header class="schedule-heading">
+        <div><p class="eyebrow" lang="en">EVERY DAY, WITH YOU</p><h1>スケジュール<span lang="en">SCHEDULE</span></h1></div>
+        <p class="today-label">今日 <time id="today-date">日本時間</time></p>
+    </header>
+    <section class="schedule-filters" aria-label="スケジュールの絞り込み">
+        <fieldset class="group-filters">
+            <legend class="sr-only">表示グループ（複数選択できます）</legend>
+            <span class="filter-label" aria-hidden="true">グループ</span>
+            {% for key, name in groups.items() %}
+            <label class="group-filter" data-group="{{ key }}"><input type="checkbox" name="group" value="{{ key }}" checked><span>{{ name }}</span></label>
+            {% endfor %}
+        </fieldset>
+        <div class="category-filter"><label for="category-filter">カテゴリ</label><div class="select-wrap"><select id="category-filter"><option value="">すべてのカテゴリ</option>{% for category in totals.categories|sort %}<option value="{{ category }}">{{ category or '未分類' }}</option>{% endfor %}</select></div></div>
+        <button class="filter-reset" id="filter-reset" type="button">すべて表示</button>
+    </section>
+    <div class="schedule-toolbar">
+        <div class="month-heading"><h2><time id="schedule-month" datetime="{{ '%04d-%02d'|format(year, month) }}">{{ year }}<span>年</span> <strong>{{ '%02d'|format(month) }}</strong><span>月</span></time></h2><span class="count-badge" id="month-count" aria-live="polite">{{ totals.events }}件の予定</span></div>
+        <nav class="schedule-month-nav" aria-label="表示月の切り替え">
+            <a class="month-link" href="{{ url_for('schedule', year=prev_year, month=prev_month) }}" rel="prev" aria-label="{{ prev_year }}年{{ prev_month }}月へ">前月</a>
+            <a class="month-link current-month" href="{{ url_for('schedule') }}">今月</a>
+            <a class="month-link" href="{{ url_for('schedule', year=next_year, month=next_month) }}" rel="next" aria-label="{{ next_year }}年{{ next_month }}月へ">次月</a>
+        </nav>
+    </div>
+    <p class="schedule-guide" id="schedule-guide">日付やタイトルを選ぶと、その日の詳しい予定を確認できます。</p>
+    <p class="filter-notice" id="filter-notice" role="status" hidden></p>
+    <noscript><p class="filter-notice">日付の選択・絞り込み・詳細表示にはJavaScriptを有効にしてください。カレンダーのタイトルから公式の詳細を開けます。</p></noscript>
+    <div class="schedule-layout">
+        <section class="schedule-calendar" aria-labelledby="schedule-month" aria-describedby="schedule-guide">
+            <div class="schedule-weekdays" aria-hidden="true">{% for weekday in weekdays %}<span{% if loop.first %} class="sunday"{% elif loop.last %} class="saturday"{% endif %}>{{ weekday }}</span>{% endfor %}</div>
+            <ol class="schedule-grid" aria-label="{{ year }}年{{ month }}月の日付別スケジュール">
+                {% for cell in range(((first_weekday + day_count + 6) // 7) * 7) %}
+                {% set day = cell - first_weekday + 1 %}
+                {% if 1 <= day <= day_count %}
+                {% set schedule = days.by_date.get(day) %}
+                <li class="schedule-day{% if cell % 7 == 0 %} sunday{% elif cell % 7 == 6 %} saturday{% endif %}" data-date="{{ '%04d-%02d-%02d'|format(year, month, day) }}">
+                    <h3 class="schedule-date"><button class="schedule-date-button" type="button" aria-pressed="false" aria-controls="schedule-selected-content" aria-label="{{ month }}月{{ day }}日 {{ weekdays[cell % 7] }}曜日の予定を表示"><time datetime="{{ '%04d-%02d-%02d'|format(year, month, day) }}">{{ day }}</time><span class="day-count" aria-hidden="true"></span></button></h3>
+                    <ul class="schedule-events">
+                        {% if schedule %}{% for event in schedule.events %}
+                        <li class="schedule-event"><a class="schedule-event-link" data-group="{{ event.group }}" data-category="{{ event.category }}" href="{{ event.url }}" target="_blank" rel="noopener noreferrer" title="{{ groups.get(event.group, 'グループ未設定') }}・{{ event.category }}：{{ event.title }}" aria-label="{{ groups.get(event.group, 'グループ未設定') }}・{{ event.category }}：{{ event.title }}"><span class="event-group-mark" aria-hidden="true">{{ {'equal': '＝', 'not_equal': '≠', 'nearly_equal': '≒'}.get(event.group, '') }}</span><span class="event-title">{{ event.title }}</span></a></li>
+                        {% endfor %}{% endif %}
+                    </ul>
+                </li>
+                {% else %}<li class="schedule-blank" aria-hidden="true"></li>{% endif %}
+                {% endfor %}
+            </ol>
+        </section>
+        <section class="schedule-panel selected-panel" aria-labelledby="schedule-selected-heading">
+            <div class="panel-heading"><h2 id="schedule-selected-heading">選択した日の予定</h2><span class="panel-caption" lang="en">PICK A DAY</span></div>
+            <div id="schedule-selected-content" aria-live="polite" aria-atomic="true">
+                <div class="selected-date-heading"><time id="schedule-selected-date"></time><span class="count-badge" id="selected-count"></span></div>
+                <ul class="schedule-detail-events" id="schedule-selected-events"></ul>
+                <p class="panel-empty" id="schedule-selected-empty" hidden></p>
+            </div>
+        </section>
+        <section class="schedule-panel upcoming-panel" aria-labelledby="schedule-upcoming-heading">
+            <div class="panel-heading"><h2 id="schedule-upcoming-heading">今後の予定</h2><span class="panel-caption" lang="en">COMING UP</span></div>
+            <p class="panel-note">今日より後の予定<br>{{ year }}年{{ month }}月の取得データから表示</p>
+            <div class="schedule-upcoming-content" tabindex="0" role="region" aria-labelledby="schedule-upcoming-heading">
+                <ol class="schedule-upcoming-days" id="schedule-upcoming-days"></ol>
+                <p class="panel-empty" id="schedule-upcoming-empty" hidden>この月に今日より後の予定はありません。</p>
+            </div>
+        </section>
+    </div>
+    <p class="schedule-footnote">予定は各グループの公式サイトの掲載情報です。最新の詳細・変更は公式サイトをご確認ください。</p>
+</main>
+<footer class="site-footer page-container"><p>イコノイジョイ スケジュール<span>非公式スケジュールサイト</span></p><nav aria-label="各グループの公式サイト"><a href="https://equal-love.jp/" target="_blank" rel="noopener noreferrer" data-group="equal">＝LOVE 公式</a><a href="https://not-equal-me.jp/" target="_blank" rel="noopener noreferrer" data-group="not_equal">≠ME 公式</a><a href="https://nearly-equal-joy.jp/" target="_blank" rel="noopener noreferrer" data-group="nearly_equal">≒JOY 公式</a></nav></footer>
+</body>
+</html>

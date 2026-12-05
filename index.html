@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="＝LOVE・≠ME・≒JOYの公式スケジュールをまとめて確認。グループ・カテゴリで絞り込める月間カレンダーです。">
+    <meta name="theme-color" content="#ffffff">
+    <title>イコノイジョイ スケジュール</title>
+    <link rel="stylesheet" href="./static/css/style.css">
+    <link rel="stylesheet" href="./static/css/schedule.css">
+    <script src="./static/js/schedule-static.js" defer></script>
+</head>
+<body class="schedule-app">
+<a class="skip-link" href="#main-content">スケジュールへ移動</a>
+<header class="site-header">
+    <div class="page-container header-inner">
+        <a class="site-brand" href="./index.html" aria-label="イコノイジョイ スケジュール・今月へ">
+            <span class="brand-symbols" aria-hidden="true"><span data-group="equal">＝</span><span data-group="not_equal">≠</span><span data-group="nearly_equal">≒</span></span>
+            <span class="brand-text">イコノイジョイ<span lang="en">SCHEDULE</span></span>
+        </a>
+        <p class="header-caption">3グループの予定を、ひとつに。</p>
+        <span class="header-groups" aria-label="対象グループ"><span data-group="equal">＝LOVE</span><span data-group="not_equal">≠ME</span><span data-group="nearly_equal">≒JOY</span></span>
+    </div>
+</header>
+<main class="page-container schedule-page" id="main-content">
+    <header class="schedule-heading">
+        <div><p class="eyebrow" lang="en">EVERY DAY, WITH YOU</p><h1>スケジュール<span lang="en">SCHEDULE</span></h1></div>
+        <p class="today-label">今日 <time id="today-date">日本時間</time></p>
+    </header>
+    <section class="schedule-filters" aria-label="スケジュールの絞り込み">
+        <fieldset class="group-filters">
+            <legend class="sr-only">表示グループ（複数選択できます）</legend>
+            <span class="filter-label" aria-hidden="true">グループ</span>
+            <label class="group-filter" data-group="equal"><input type="checkbox" name="group" value="equal" checked><span>＝LOVE</span></label>
+            <label class="group-filter" data-group="not_equal"><input type="checkbox" name="group" value="not_equal" checked><span>≠ME</span></label>
+            <label class="group-filter" data-group="nearly_equal"><input type="checkbox" name="group" value="nearly_equal" checked><span>≒JOY</span></label>
+        </fieldset>
+        <div class="category-filter"><label for="category-filter">カテゴリ</label><div class="select-wrap"><select id="category-filter"><option value="">すべてのカテゴリ</option></select></div></div>
+        <button class="filter-reset" id="filter-reset" type="button">すべて表示</button>
+    </section>
+    <div class="schedule-toolbar">
+        <div class="month-heading"><h2><time id="schedule-month"></time></h2><span class="count-badge" id="month-count" aria-live="polite">読み込み中</span></div>
+        <nav class="schedule-month-nav" aria-label="表示月の切り替え">
+            <a class="month-link" href="./index.html" rel="prev">前月</a>
+            <a class="month-link current-month" href="./index.html">今月</a>
+            <a class="month-link" href="./index.html" rel="next">次月</a>
+        </nav>
+    </div>
+    <p class="schedule-guide" id="schedule-guide">日付やタイトルを選ぶと、その日の詳しい予定を確認できます。</p>
+    <p class="filter-notice" id="filter-notice" role="status" hidden></p>
+    <p class="filter-notice" id="data-status" role="status">スケジュールを読み込んでいます。</p>
+    <noscript><p class="filter-notice">スケジュールの表示にはJavaScriptを有効にしてください。</p></noscript>
+    <div class="schedule-layout">
+        <section class="schedule-calendar" aria-labelledby="schedule-month" aria-describedby="schedule-guide">
+            <div class="schedule-weekdays" aria-hidden="true"><span class="sunday">日</span><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span class="saturday">土</span></div>
+            <ol class="schedule-grid" aria-label="日付別スケジュール"></ol>
+        </section>
+        <section class="schedule-panel selected-panel" aria-labelledby="schedule-selected-heading">
+            <div class="panel-heading"><h2 id="schedule-selected-heading">選択した日の予定</h2><span class="panel-caption" lang="en">PICK A DAY</span></div>
+            <div id="schedule-selected-content" aria-live="polite" aria-atomic="true">
+                <div class="selected-date-heading"><time id="schedule-selected-date"></time><span class="count-badge" id="selected-count"></span></div>
+                <ul class="schedule-detail-events" id="schedule-selected-events"></ul>
+                <p class="panel-empty" id="schedule-selected-empty" hidden></p>
+            </div>
+        </section>
+        <section class="schedule-panel upcoming-panel" aria-labelledby="schedule-upcoming-heading">
+            <div class="panel-heading"><h2 id="schedule-upcoming-heading">今後の予定</h2><span class="panel-caption" lang="en">COMING UP</span></div>
+            <p class="panel-note">今日より後の予定<br><span id="upcoming-month-note"></span></p>
+            <div class="schedule-upcoming-content" tabindex="0" role="region" aria-labelledby="schedule-upcoming-heading">
+                <ol class="schedule-upcoming-days" id="schedule-upcoming-days"></ol>
+                <p class="panel-empty" id="schedule-upcoming-empty" hidden>この月に今日より後の予定はありません。</p>
+            </div>
+        </section>
+    </div>
+    <p class="schedule-footnote">予定は各グループの公式サイトの掲載情報です。最新の詳細・変更は公式サイトをご確認ください。</p>
+</main>
+<footer class="site-footer page-container"><p>イコノイジョイ スケジュール<span>非公式スケジュールサイト</span></p><nav aria-label="各グループの公式サイト"><a href="https://equal-love.jp/" target="_blank" rel="noopener noreferrer" data-group="equal">＝LOVE 公式</a><a href="https://not-equal-me.jp/" target="_blank" rel="noopener noreferrer" data-group="not_equal">≠ME 公式</a><a href="https://nearly-equal-joy.jp/" target="_blank" rel="noopener noreferrer" data-group="nearly_equal">≒JOY 公式</a></nav></footer>
+</body>
+</html>
