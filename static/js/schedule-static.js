@@ -54,8 +54,11 @@
 
     function createEventItem(event) {
         const item = document.createElement('li');
-        item.className = 'detail-event';
-        item.dataset.group = event.group;
+        item.className = 'detail-event-item';
+        const url = safeURL(event.url);
+        const card = document.createElement(url ? 'a' : 'div');
+        card.className = 'detail-event';
+        card.dataset.group = event.group;
         const meta = document.createElement('div');
         meta.className = 'detail-meta';
         const group = document.createElement('span');
@@ -67,17 +70,21 @@
         const title = document.createElement('h3');
         title.className = 'detail-title';
         title.textContent = event.title;
-        const link = document.createElement('a');
-        link.className = 'detail-link';
-        // 外部データをHTMLとして挿入せず、リンクのプロトコルも制限する。
-        const url = safeURL(event.url);
-        if (url) link.href = url;
-        link.target = '_blank';
-        link.rel = 'noopener noreferrer';
-        link.textContent = '公式サイトで詳細を見る';
-        link.setAttribute('aria-label', `${event.title}・公式サイトで詳細を見る（新しいタブ）`);
         meta.append(group, category);
-        item.append(meta, title, link);
+        card.append(meta, title);
+        if (url) {
+            card.href = url;
+            card.target = '_blank';
+            card.rel = 'noopener noreferrer';
+            const icon = document.createElement('span');
+            icon.className = 'detail-external-icon';
+            icon.setAttribute('aria-hidden', 'true');
+            const hint = document.createElement('span');
+            hint.className = 'sr-only';
+            hint.textContent = '（公式サイト・新しいタブで開きます）';
+            card.append(icon, hint);
+        }
+        item.append(card);
         return item;
     }
 

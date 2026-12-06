@@ -43,6 +43,7 @@ class Node {
 
 const source = await fs.readFile(new URL('../static/js/schedule-static.js', import.meta.url), 'utf8');
 const fixture = JSON.parse(await fs.readFile(new URL('../data/2026-12.json', import.meta.url), 'utf8'));
+const fixtureCount = Object.values(fixture).reduce((count, day) => count + day.events.length, 0);
 const root = new Node('main', 'schedule-page');
 const ids = {};
 for (const id of ['today-date', 'category-filter', 'schedule-selected-events', 'schedule-selected-empty',
@@ -100,7 +101,7 @@ vm.runInContext(source, context);
 await settle();
 assert.equal(root.dataset.year, 2026, '初期年月は日本時間（UTCでは前日）');
 assert.equal(ids['today-date'].dateTime, '2026-12-05');
-assert.equal(ids['month-count'].textContent, '67件の予定');
+assert.equal(ids['month-count'].textContent, `${fixtureCount}件の予定`);
 assert.equal(root.querySelectorAll('.schedule-day').length, 31);
 assert.equal(root.querySelector('.is-selected').dataset.date, '2026-12-05');
 assert.equal(ids['data-status'].hidden, true);
@@ -113,6 +114,21 @@ grid.listeners.keydown({ target: secondDay.querySelector('.schedule-date-button'
 assert.equal(prevented, true);
 assert.equal(ids['schedule-selected-date'].dateTime, '2026-12-09');
 assert.ok(root.querySelectorAll('.schedule-event-link').every(link => link.href.startsWith('https://')));
+for (const panel of [ids['schedule-selected-events'], ids['schedule-upcoming-days']]) {
+    const cards = panel.querySelectorAll('.detail-event');
+    assert.ok(cards.length > 0);
+    for (const card of cards) {
+        assert.equal(card.tagName, 'a', 'カード全体がキーボードで操作できるリンク');
+        assert.ok(card.href.startsWith('https://'));
+        assert.equal(card.target, '_blank');
+        assert.equal(card.rel, 'noopener noreferrer');
+        assert.ok(card.querySelector('.detail-meta'));
+        assert.ok(card.querySelector('.detail-title'));
+        assert.equal(card.querySelector('.detail-external-icon').attributes['aria-hidden'], 'true');
+        assert.equal(card.querySelectorAll('a').length, 0, 'リンクを入れ子にしない');
+        assert.equal(card.querySelector('.detail-link'), null);
+    }
+}
 assert.ok(ids['schedule-upcoming-days'].children.every(item => item.querySelector('time').dateTime > '2026-12-05'));
 const inputs = root.querySelectorAll('input[name="group"]');
 inputs[0].checked = false; inputs[0].listeners.change();
@@ -131,7 +147,7 @@ await click(root.querySelector('[rel="prev"]'));
 await click(root.querySelector('[rel="prev"]'));
 assert.equal(root.dataset.year, 2026); assert.equal(root.dataset.month, 12);
 await click(ids['filter-reset']);
-assert.equal(ids['month-count'].textContent, '67件の予定');
+assert.equal(ids['month-count'].textContent, `${fixtureCount}件の予定`);
 await goto(2026, 11); assert.equal(ids['month-count'].textContent, '190件の予定');
 for (const mode of ['network', 'invalid-json', []]) {
     responseMode = mode; await goto(2026, 12);
@@ -162,7 +178,26 @@ const eventLink = root.querySelector('.schedule-event-link');
 assert.equal(eventLink.textContent, '＝' + attack);
 assert.equal(eventLink.href, undefined);
 assert.equal(root.querySelectorAll('img').length, 0);
+// 選択日と今後の予定で、URLの有無による挙動を揃える。
+const cardEvents = ['', 'javascript:alert(1)', 'https://[', 'https://equal-love.jp/schedule/detail/12511'].map((url, index) => ({
+    group: ['equal', 'not_equal', 'nearly_equal', 'equal'][index], category: 'テスト', title: `予定${index}`, url
+}));
+responseMode = Object.fromEntries([5, 6].map(day => [String(day), {
+    year: 2026, month: 12, date: String(day), events: cardEvents
+}]));
+await goto(2026, 12);
+for (const panel of [ids['schedule-selected-events'], ids['schedule-upcoming-days']]) {
+    const cards = panel.querySelectorAll('.detail-event');
+    assert.equal(cards.length, 4);
+    cards.forEach((card, index) => {
+        assert.equal(card.dataset.group, cardEvents[index].group);
+        assert.equal(card.querySelector('.detail-title').textContent, cardEvents[index].title);
+        assert.equal(card.tagName, index === 3 ? 'a' : 'div');
+        assert.equal(card.href, index === 3 ? cardEvents[index].url : undefined);
+        assert.equal(card.querySelectorAll('.detail-external-icon').length, index === 3 ? 1 : 0);
+    });
+}
 responseMode = 'fixture'; await click(root.querySelector('.current-month'));
-assert.equal(ids['month-count'].textContent, '67件の予定');
+assert.equal(ids['month-count'].textContent, `${fixtureCount}件の予定`);
 assert.ok(requests.every(url => url.startsWith('./data/')));
 console.log('PASS: JST initial month, real JSON totals, filters, year rollover, history, missing/empty/partial data, network/JSON/schema errors, safe DOM/URLs, relative paths.');
