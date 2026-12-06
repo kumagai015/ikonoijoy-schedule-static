@@ -8,14 +8,14 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "光文社「FLASH」※瀧脇笙古",
-                "url": "https://equal-love.jp/schedule/detail/12511"
+                "title": "TBS系「ラヴィット！」※齋藤樹愛羅",
+                "url": "https://equal-love.jp/schedule/detail/12495"
             },
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "TBS系「ラヴィット！」※齋藤樹愛羅",
-                "url": "https://equal-love.jp/schedule/detail/12495"
+                "title": "光文社「FLASH」※瀧脇笙古",
+                "url": "https://equal-love.jp/schedule/detail/12511"
             },
             {
                 "group": "nearly_equal",
@@ -110,20 +110,14 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "Artistspoken「イマフレランチ」※大場花菜",
-                "url": "https://equal-love.jp/schedule/detail/10749"
-            },
-            {
-                "group": "equal",
-                "category": "メディア",
                 "title": "テレビ朝日「ラブ!!Jリーグ」　※大場花菜、山本杏奈",
                 "url": "https://equal-love.jp/schedule/detail/12472"
             },
             {
-                "group": "not_equal",
+                "group": "equal",
                 "category": "メディア",
-                "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/7581"
+                "title": "Artistspoken「イマフレランチ」※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/10749"
             },
             {
                 "group": "not_equal",
@@ -136,6 +130,12 @@
                 "category": "メディア",
                 "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
                 "url": "https://not-equal-me.jp/schedule/detail/6565"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7581"
             },
             {
                 "group": "nearly_equal",
@@ -166,14 +166,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
-                "url": "https://not-equal-me.jp/schedule/detail/7872"
+                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+                "url": "https://not-equal-me.jp/schedule/detail/6496"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
-                "url": "https://not-equal-me.jp/schedule/detail/6496"
+                "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
+                "url": "https://not-equal-me.jp/schedule/detail/7872"
             },
             {
                 "group": "nearly_equal",
@@ -196,10 +196,40 @@
         "weekday": "日",
         "events": [
             {
+                "group": "equal",
+                "category": "メディア",
+                "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※齋藤樹愛羅",
+                "url": "https://equal-love.jp/schedule/detail/11192"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "FM NACK5『＝LOVE大場花菜の「はなまる！」』※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/12310"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "BSフジ「Trailblazers～次なる日本の革新者たち～」※蟹沢萌子",
+                "url": "https://not-equal-me.jp/schedule/detail/7542"
+            },
+            {
                 "group": "not_equal",
                 "category": "メディア",
                 "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
                 "url": "https://not-equal-me.jp/schedule/detail/6370"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7152"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "MBSラジオ「アッパレやってまーす！～日曜日です～」※江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4019"
             },
             {
                 "group": "nearly_equal",
@@ -252,12 +282,6 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4140"
-            },
-            {
-                "group": "nearly_equal",
-                "category": "メディア",
                 "title": "関西テレビ「ピーチケパーチケ」 ※≒JOY",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/4180"
             },
@@ -266,6 +290,12 @@
                 "category": "メディア",
                 "title": "TBSラジオ「こねくと」※市原愛弓、江角怜音",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/4182"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4140"
             }
         ]
     },
@@ -298,14 +328,14 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "Artistspoken「イマフレランチ」※大場花菜",
-                "url": "https://equal-love.jp/schedule/detail/10750"
+                "title": "YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#4※野口衣織",
+                "url": "https://equal-love.jp/schedule/detail/12501"
             },
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#4※野口衣織",
-                "url": "https://equal-love.jp/schedule/detail/12501"
+                "title": "Artistspoken「イマフレランチ」※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/10750"
             },
             {
                 "group": "nearly_equal",
@@ -326,6 +356,24 @@
                 "category": "メディア",
                 "title": "テレビ東京「出没！アド街ック天国」※瀧脇笙古",
                 "url": "https://equal-love.jp/schedule/detail/12505"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "TELASAオリジナル「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
+                "url": "https://equal-love.jp/schedule/detail/12469"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "日本テレビ系「1億人の大質問!?笑ってコラえて！」※齋藤樹愛羅",
+                "url": "https://equal-love.jp/schedule/detail/12521"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "NHK総合「Venue101」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12523"
             },
             {
                 "group": "not_equal",
@@ -370,14 +418,14 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "ニッポン放送「＝LOVEのイコラフ」",
-                "url": "https://equal-love.jp/schedule/detail/10455"
+                "title": "TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」 ※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12507"
             },
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」 ※＝LOVE",
-                "url": "https://equal-love.jp/schedule/detail/12507"
+                "title": "ニッポン放送「＝LOVEのイコラフ」",
+                "url": "https://equal-love.jp/schedule/detail/10455"
             }
         ]
     },
@@ -463,15 +511,15 @@
             },
             {
                 "group": "nearly_equal",
-                "category": "メディア",
-                "title": "TBSチャンネル1「SASUKEアイドル予選会2026完全版」※大信田美月、小澤愛実",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4121"
-            },
-            {
-                "group": "nearly_equal",
                 "category": "握手会",
                 "title": "≒JOY 6thシングル発売記念 オンライン個別お話し会",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/3979"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "TBSチャンネル1「SASUKEアイドル予選会2026完全版」※大信田美月、小澤愛実",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4121"
             }
         ]
     },
