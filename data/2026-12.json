@@ -250,6 +250,36 @@
                 "category": "メディア",
                 "title": "ニッポン放送「＝LOVEのイコラフ」",
                 "url": "https://equal-love.jp/schedule/detail/10454"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "フジテレビ(関東ローカル)『≠ME 名無しのシンデレラ』",
+                "url": "https://not-equal-me.jp/schedule/detail/7745"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "TOKAI RADIO「OH! MY CHANNEL!」※天野香乃愛、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4176"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4002"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "FM AICHI「AFTERNOON COLORS」※天野香乃愛、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4174"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4172"
             }
         ]
     },
@@ -282,8 +312,8 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "関西テレビ「ピーチケパーチケ」 ※≒JOY",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4180"
+                "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4140"
             },
             {
                 "group": "nearly_equal",
@@ -294,8 +324,8 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4140"
+                "title": "関西テレビ「ピーチケパーチケ」 ※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4180"
             }
         ]
     },
@@ -511,15 +541,15 @@
             },
             {
                 "group": "nearly_equal",
-                "category": "握手会",
-                "title": "≒JOY 6thシングル発売記念 オンライン個別お話し会",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/3979"
-            },
-            {
-                "group": "nearly_equal",
                 "category": "メディア",
                 "title": "TBSチャンネル1「SASUKEアイドル予選会2026完全版」※大信田美月、小澤愛実",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/4121"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "握手会",
+                "title": "≒JOY 6thシングル発売記念 オンライン個別お話し会",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/3979"
             }
         ]
     },
@@ -599,15 +629,15 @@
             },
             {
                 "group": "nearly_equal",
-                "category": "メディア",
-                "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/2828"
-            },
-            {
-                "group": "nearly_equal",
                 "category": "ライブ/イベント",
                 "title": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」東京都・TOYOTA ARENA TOKYO",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/3823"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/2828"
             }
         ]
     },
