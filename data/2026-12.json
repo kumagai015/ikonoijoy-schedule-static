@@ -178,14 +178,14 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "TOKYO MX「音ボケPOPS」※天野香乃愛、市原愛弓、江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4158"
+                "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4058"
             },
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4058"
+                "title": "TOKYO MX「音ボケPOPS」※天野香乃愛、市原愛弓、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4158"
             }
         ]
     },
@@ -228,14 +228,14 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "MBSラジオ「アッパレやってまーす！～日曜日です～」※江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4019"
+                "title": "BS-TBS「SASUKEアイドル予選会2026 激闘の舞台裏完全密着SP」※大信田美月、小澤愛実",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4119"
             },
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "BS-TBS「SASUKEアイドル予選会2026 激闘の舞台裏完全密着SP」※大信田美月、小澤愛実",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4119"
+                "title": "MBSラジオ「アッパレやってまーす！～日曜日です～」※江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4019"
             }
         ]
     },
@@ -260,14 +260,8 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "TOKAI RADIO「OH! MY CHANNEL!」※天野香乃愛、江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4176"
-            },
-            {
-                "group": "nearly_equal",
-                "category": "メディア",
-                "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4002"
+                "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4172"
             },
             {
                 "group": "nearly_equal",
@@ -278,8 +272,14 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4172"
+                "title": "TOKAI RADIO「OH! MY CHANNEL!」※天野香乃愛、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4176"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4002"
             }
         ]
     },
@@ -318,14 +318,20 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
+                "title": "関西テレビ「ピーチケパーチケ」 ※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4180"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
                 "title": "TBSラジオ「こねくと」※市原愛弓、江角怜音",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/4182"
             },
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "関西テレビ「ピーチケパーチケ」 ※≒JOY",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4180"
+                "title": "「BOMB 1月号」※逢田珠里依、藤沢莉子",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4206"
             }
         ]
     },
@@ -456,6 +462,12 @@
                 "category": "メディア",
                 "title": "ニッポン放送「＝LOVEのイコラフ」",
                 "url": "https://equal-love.jp/schedule/detail/10455"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4204"
             }
         ]
     },
@@ -470,6 +482,12 @@
                 "category": "メディア",
                 "title": "SHOWROOM「火曜はじょ〜いドン！」",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/2765"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "Fm yokohama「Tresen」※小澤愛実、山田杏佳",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4201"
             }
         ]
     },
@@ -629,15 +647,15 @@
             },
             {
                 "group": "nearly_equal",
-                "category": "ライブ/イベント",
-                "title": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」東京都・TOYOTA ARENA TOKYO",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/3823"
-            },
-            {
-                "group": "nearly_equal",
                 "category": "メディア",
                 "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/2828"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "ライブ/イベント",
+                "title": "≒JOY 全国ツアー2026「この夏 全部 全部 僕にください」東京都・TOYOTA ARENA TOKYO",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/3823"
             }
         ]
     },

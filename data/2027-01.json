@@ -115,7 +115,14 @@
         "month": 1,
         "date": "14",
         "weekday": "木",
-        "events": []
+        "events": [
+            {
+                "group": "nearly_equal",
+                "category": "握手会",
+                "title": "≒JOY 4周年コンサート「≒JOY 4th ANNIVERSARY PREMIUM CONCERT」 発売記念オンライン個別サイン会",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4191"
+            }
+        ]
     },
     "15": {
         "year": 2027,
@@ -213,7 +220,14 @@
         "month": 1,
         "date": "25",
         "weekday": "月",
-        "events": []
+        "events": [
+            {
+                "group": "nearly_equal",
+                "category": "握手会",
+                "title": "≒JOY 4周年コンサート「≒JOY 4th ANNIVERSARY PREMIUM CONCERT」 発売記念オンライン個別サイン会",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4192"
+            }
+        ]
     },
     "26": {
         "year": 2027,
