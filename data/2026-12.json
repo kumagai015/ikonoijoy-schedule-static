@@ -46,8 +46,8 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/7390"
+                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
+                "url": "https://not-equal-me.jp/schedule/detail/6287"
             },
             {
                 "group": "not_equal",
@@ -58,8 +58,8 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
-                "url": "https://not-equal-me.jp/schedule/detail/6287"
+                "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7390"
             }
         ]
     },
@@ -69,12 +69,6 @@
         "date": "3",
         "weekday": "木",
         "events": [
-            {
-                "group": "not_equal",
-                "category": "メディア",
-                "title": "TBS系「ニンゲン観察バラエティ モニタリング」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/8282"
-            },
             {
                 "group": "not_equal",
                 "category": "メディア",
@@ -92,6 +86,12 @@
                 "category": "メディア",
                 "title": "フジテレビ「くりぃむトーク！超体験!?グランプリ」※櫻井もも",
                 "url": "https://not-equal-me.jp/schedule/detail/8120"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "TBS系「ニンゲン観察バラエティ モニタリング」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/8282"
             },
             {
                 "group": "not_equal",
@@ -140,14 +140,14 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "「ENCOUNT」※天野香乃愛、江角怜音、大信田美月、髙橋舞、藤沢莉子、村山結香",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4185"
+                "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/2825"
             },
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/2825"
+                "title": "「ENCOUNT」※天野香乃愛、江角怜音、大信田美月、髙橋舞、藤沢莉子、村山結香",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4185"
             }
         ]
     },
@@ -178,14 +178,14 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4058"
+                "title": "TOKYO MX「音ボケPOPS」※天野香乃愛、市原愛弓、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4158"
             },
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "TOKYO MX「音ボケPOPS」※天野香乃愛、市原愛弓、江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4158"
+                "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4058"
             }
         ]
     },
@@ -260,8 +260,8 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4172"
+                "title": "TOKAI RADIO「OH! MY CHANNEL!」※天野香乃愛、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4176"
             },
             {
                 "group": "nearly_equal",
@@ -272,8 +272,8 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "TOKAI RADIO「OH! MY CHANNEL!」※天野香乃愛、江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4176"
+                "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4172"
             },
             {
                 "group": "nearly_equal",
@@ -289,6 +289,12 @@
         "date": "8",
         "weekday": "火",
         "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "フジテレビ・FODプレミアム「キミはもっと＝LOVEを愛せるか!!!」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/11689"
+            },
             {
                 "group": "nearly_equal",
                 "category": "メディア",
@@ -312,8 +318,8 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4140"
+                "title": "TBSラジオ「こねくと」※市原愛弓、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4182"
             },
             {
                 "group": "nearly_equal",
@@ -324,8 +330,8 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "TBSラジオ「こねくと」※市原愛弓、江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4182"
+                "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4140"
             },
             {
                 "group": "nearly_equal",
@@ -478,16 +484,22 @@
         "weekday": "火",
         "events": [
             {
-                "group": "nearly_equal",
+                "group": "not_equal",
                 "category": "メディア",
-                "title": "SHOWROOM「火曜はじょ〜いドン！」",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/2765"
+                "title": "双葉社「EX大衆1・2月合併号」※落合希来里",
+                "url": "https://not-equal-me.jp/schedule/detail/8117"
             },
             {
                 "group": "nearly_equal",
                 "category": "メディア",
                 "title": "Fm yokohama「Tresen」※小澤愛実、山田杏佳",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/4201"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "SHOWROOM「火曜はじょ〜いドン！」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/2765"
             }
         ]
     },
@@ -503,7 +515,14 @@
         "month": 12,
         "date": "17",
         "weekday": "木",
-        "events": []
+        "events": [
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "FM AICHI「中電シーティーアイWelcome Generation」※天野香乃愛、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4208"
+            }
+        ]
     },
     "18": {
         "year": 2026,
@@ -542,6 +561,12 @@
                 "category": "メディア",
                 "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
                 "url": "https://not-equal-me.jp/schedule/detail/6498"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "FM AICHI「沢井里奈のさわやか#さわーたいむ」※天野香乃愛、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4210"
             }
         ]
     },
