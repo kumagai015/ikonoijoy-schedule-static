@@ -72,8 +72,8 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#2 ※鈴木瞳美",
-                "url": "https://not-equal-me.jp/schedule/detail/8275"
+                "title": "フジテレビ「くりぃむトーク！超体験!?グランプリ」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/8120"
             },
             {
                 "group": "not_equal",
@@ -84,14 +84,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "フジテレビ「くりぃむトーク！超体験!?グランプリ」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/8120"
+                "title": "TBS系「ニンゲン観察バラエティ モニタリング」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/8282"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "TBS系「ニンゲン観察バラエティ モニタリング」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/8282"
+                "title": "YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#2 ※鈴木瞳美",
+                "url": "https://not-equal-me.jp/schedule/detail/8275"
             },
             {
                 "group": "not_equal",
@@ -210,14 +210,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "BSフジ「Trailblazers～次なる日本の革新者たち～」※蟹沢萌子",
-                "url": "https://not-equal-me.jp/schedule/detail/7542"
+                "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
+                "url": "https://not-equal-me.jp/schedule/detail/6370"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
-                "url": "https://not-equal-me.jp/schedule/detail/6370"
+                "title": "BSフジ「Trailblazers～次なる日本の革新者たち～」※蟹沢萌子",
+                "url": "https://not-equal-me.jp/schedule/detail/7542"
             },
             {
                 "group": "not_equal",
@@ -312,8 +312,26 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
+                "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7391"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
+                "url": "https://not-equal-me.jp/schedule/detail/6288"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
                 "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
                 "url": "https://not-equal-me.jp/schedule/detail/8113"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "フジテレビ「めざましテレビ」※林澪花、宮野陽菜、吉野心春",
+                "url": "https://not-equal-me.jp/schedule/detail/8393"
             },
             {
                 "group": "nearly_equal",
