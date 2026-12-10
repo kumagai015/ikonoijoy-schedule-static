@@ -72,26 +72,26 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "フジテレビ「くりぃむトーク！超体験!?グランプリ」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/8120"
-            },
-            {
-                "group": "not_equal",
-                "category": "メディア",
                 "title": "dazzlin × 谷崎早耶コラボレーションアイテム発売記念インスタライブ※谷崎早耶",
                 "url": "https://not-equal-me.jp/schedule/detail/8271"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "TBS系「ニンゲン観察バラエティ モニタリング」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/8282"
+                "title": "フジテレビ「くりぃむトーク！超体験!?グランプリ」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/8120"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
                 "title": "YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#2 ※鈴木瞳美",
                 "url": "https://not-equal-me.jp/schedule/detail/8275"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "TBS系「ニンゲン観察バラエティ モニタリング」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/8282"
             },
             {
                 "group": "not_equal",
@@ -372,6 +372,18 @@
                 "url": "https://equal-love.jp/schedule/detail/10506"
             },
             {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "ニッポン放送「日清製粉ウェルナ presents ≠ME 蟹沢萌子のごほうびラジオ」",
+                "url": "https://not-equal-me.jp/schedule/detail/7775"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#3 ※鈴木瞳美",
+                "url": "https://not-equal-me.jp/schedule/detail/8371"
+            },
+            {
                 "group": "nearly_equal",
                 "category": "メディア",
                 "title": "SHOWROOM　＝LOVE 山本杏奈の「教えて、花便り」※大信田美月",
@@ -528,6 +540,12 @@
         "weekday": "水",
         "events": [
             {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "Maison de FLEUR × 尾木波菜、鈴木瞳美コラボレーションアイテム発売記念インスタライブ※尾木波菜、鈴木瞳美",
+                "url": "https://not-equal-me.jp/schedule/detail/8391"
+            },
+            {
                 "group": "nearly_equal",
                 "category": "メディア",
                 "title": "テレビ埼玉「マチコミ」※藤沢莉子",
@@ -541,6 +559,12 @@
         "date": "17",
         "weekday": "木",
         "events": [
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "ニコニコ生放送「ノイミーの休日＋」※河口夏音、冨田菜々風",
+                "url": "https://not-equal-me.jp/schedule/detail/8415"
+            },
             {
                 "group": "nearly_equal",
                 "category": "メディア",
