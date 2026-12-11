@@ -53,7 +53,14 @@
         "month": 1,
         "date": "8",
         "weekday": "金",
-        "events": []
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "「月刊アニメディア2027年2月号」※尾木波菜、鈴木瞳美、永田詩央里",
+                "url": "https://not-equal-me.jp/schedule/detail/8387"
+            }
+        ]
     },
     "9": {
         "year": 2027,
@@ -108,7 +115,14 @@
         "month": 1,
         "date": "13",
         "weekday": "水",
-        "events": []
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "ライブ/イベント",
+                "title": "『アイカツスターズ！～星々のProgress～』舞台挨拶付き完成披露上映会※尾木波菜、鈴木瞳美、永田詩央里",
+                "url": "https://not-equal-me.jp/schedule/detail/8385"
+            }
+        ]
     },
     "14": {
         "year": 2027,
@@ -192,7 +206,14 @@
         "month": 1,
         "date": "22",
         "weekday": "金",
-        "events": []
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "新作映画『アイカツスターズ！～星々のProgress～』※尾木波菜、鈴木瞳美、永田詩央里",
+                "url": "https://not-equal-me.jp/schedule/detail/8384"
+            }
+        ]
     },
     "23": {
         "year": 2027,
