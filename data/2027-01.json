@@ -4,7 +4,14 @@
         "month": 1,
         "date": "1",
         "weekday": "金",
-        "events": []
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "フジテレビ系「クイズ＄ミリオネア」※蟹沢萌子、櫻井もも、鈴木瞳美、冨田菜々風、永田詩央里",
+                "url": "https://not-equal-me.jp/schedule/detail/8423"
+            }
+        ]
     },
     "2": {
         "year": 2027,
@@ -18,7 +25,14 @@
         "month": 1,
         "date": "3",
         "weekday": "日",
-        "events": []
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "日本テレビ系「１億人の大質問!?笑ってコラえて！」新春SP※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/8389"
+            }
+        ]
     },
     "4": {
         "year": 2027,
