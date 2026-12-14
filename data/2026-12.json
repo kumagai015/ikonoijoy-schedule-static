@@ -72,26 +72,26 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "dazzlin × 谷崎早耶コラボレーションアイテム発売記念インスタライブ※谷崎早耶",
-                "url": "https://not-equal-me.jp/schedule/detail/8271"
-            },
-            {
-                "group": "not_equal",
-                "category": "メディア",
                 "title": "フジテレビ「くりぃむトーク！超体験!?グランプリ」※櫻井もも",
                 "url": "https://not-equal-me.jp/schedule/detail/8120"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#2 ※鈴木瞳美",
-                "url": "https://not-equal-me.jp/schedule/detail/8275"
+                "title": "dazzlin × 谷崎早耶コラボレーションアイテム発売記念インスタライブ※谷崎早耶",
+                "url": "https://not-equal-me.jp/schedule/detail/8271"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
                 "title": "ニッポン放送「日清製粉ウェルナ presents ≠ME 蟹沢萌子のごほうびラジオ」",
                 "url": "https://not-equal-me.jp/schedule/detail/7774"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "YouTube VOCEchannel「NEXTヘアメイク決定戦 下半期」#2 ※鈴木瞳美",
+                "url": "https://not-equal-me.jp/schedule/detail/8275"
             },
             {
                 "group": "not_equal",
@@ -166,26 +166,26 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
-                "url": "https://not-equal-me.jp/schedule/detail/6496"
-            },
-            {
-                "group": "not_equal",
-                "category": "メディア",
                 "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
                 "url": "https://not-equal-me.jp/schedule/detail/7872"
             },
             {
-                "group": "nearly_equal",
+                "group": "not_equal",
                 "category": "メディア",
-                "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4058"
+                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+                "url": "https://not-equal-me.jp/schedule/detail/6496"
             },
             {
                 "group": "nearly_equal",
                 "category": "メディア",
                 "title": "TOKYO MX「音ボケPOPS」※天野香乃愛、市原愛弓、江角怜音",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/4158"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4058"
             }
         ]
     },
@@ -260,12 +260,6 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4172"
-            },
-            {
-                "group": "nearly_equal",
-                "category": "メディア",
                 "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/4002"
             },
@@ -274,6 +268,12 @@
                 "category": "メディア",
                 "title": "FM AICHI「AFTERNOON COLORS」※天野香乃愛、江角怜音",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/4174"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4172"
             },
             {
                 "group": "nearly_equal",
@@ -324,20 +324,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
-                "url": "https://not-equal-me.jp/schedule/detail/8113"
-            },
-            {
-                "group": "not_equal",
-                "category": "メディア",
                 "title": "フジテレビ「めざましテレビ」※林澪花、宮野陽菜、吉野心春",
                 "url": "https://not-equal-me.jp/schedule/detail/8393"
             },
             {
-                "group": "nearly_equal",
+                "group": "not_equal",
                 "category": "メディア",
-                "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4140"
+                "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
+                "url": "https://not-equal-me.jp/schedule/detail/8113"
             },
             {
                 "group": "nearly_equal",
@@ -348,14 +342,20 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "TBSラジオ「こねくと」※市原愛弓、江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4182"
+                "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4140"
             },
             {
                 "group": "nearly_equal",
                 "category": "メディア",
                 "title": "関西テレビ「ピーチケパーチケ」 ※≒JOY",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/4180"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "TBSラジオ「こねくと」※市原愛弓、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4182"
             }
         ]
     },
@@ -560,6 +560,18 @@
                 "url": "https://equal-love.jp/schedule/detail/10455"
             },
             {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "フジテレビ(関東ローカル)『≠ME 名無しのシンデレラ』",
+                "url": "https://not-equal-me.jp/schedule/detail/7746"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4003"
+            },
+            {
                 "group": "nearly_equal",
                 "category": "メディア",
                 "title": "TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」※≒JOY",
@@ -582,14 +594,14 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "SHOWROOM「火曜はじょ〜いドン！」",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/2765"
+                "title": "Fm yokohama「Tresen」※小澤愛実、山田杏佳",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4201"
             },
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "Fm yokohama「Tresen」※小澤愛実、山田杏佳",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4201"
+                "title": "SHOWROOM「火曜はじょ〜いドン！」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/2765"
             }
         ]
     },
@@ -628,12 +640,6 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "ラジオNIKKEI「虎ノ門 トレンド経済研究所」※大西葵、髙橋舞",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4187"
-            },
-            {
-                "group": "nearly_equal",
-                "category": "メディア",
                 "title": "FM AICHI「中電シーティーアイWelcome Generation」※天野香乃愛、江角怜音",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/4208"
             },
@@ -642,6 +648,12 @@
                 "category": "メディア",
                 "title": "CBCラジオ「推シマシ」※天野香乃愛、江角怜音",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/4214"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "ラジオNIKKEI「虎ノ門 トレンド経済研究所」※大西葵、髙橋舞",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4187"
             }
         ]
     },

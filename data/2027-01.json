@@ -213,7 +213,14 @@
         "month": 1,
         "date": "21",
         "weekday": "木",
-        "events": []
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "Netflixシリーズ「フジヤマBOY」※大谷映美里",
+                "url": "https://equal-love.jp/schedule/detail/12549"
+            }
+        ]
     },
     "22": {
         "year": 2027,
