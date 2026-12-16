@@ -128,14 +128,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
-                "url": "https://not-equal-me.jp/schedule/detail/6565"
+                "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7581"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/7581"
+                "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
+                "url": "https://not-equal-me.jp/schedule/detail/6565"
             },
             {
                 "group": "nearly_equal",
@@ -216,14 +216,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/7152"
+                "title": "BSフジ「Trailblazers～次なる日本の革新者たち～」※蟹沢萌子",
+                "url": "https://not-equal-me.jp/schedule/detail/7542"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "BSフジ「Trailblazers～次なる日本の革新者たち～」※蟹沢萌子",
-                "url": "https://not-equal-me.jp/schedule/detail/7542"
+                "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7152"
             },
             {
                 "group": "nearly_equal",
@@ -324,14 +324,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
-                "url": "https://not-equal-me.jp/schedule/detail/8113"
+                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
+                "url": "https://not-equal-me.jp/schedule/detail/6288"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
-                "url": "https://not-equal-me.jp/schedule/detail/6288"
+                "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
+                "url": "https://not-equal-me.jp/schedule/detail/8113"
             },
             {
                 "group": "nearly_equal",
@@ -424,14 +424,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/7582"
+                "title": "「音楽ナタリー」※尾木波菜、鈴木瞳美、永田詩央里",
+                "url": "https://not-equal-me.jp/schedule/detail/8420"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "「音楽ナタリー」※尾木波菜、鈴木瞳美、永田詩央里",
-                "url": "https://not-equal-me.jp/schedule/detail/8420"
+                "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7582"
             },
             {
                 "group": "nearly_equal",
@@ -474,14 +474,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
-                "url": "https://not-equal-me.jp/schedule/detail/7873"
+                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+                "url": "https://not-equal-me.jp/schedule/detail/6497"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
-                "url": "https://not-equal-me.jp/schedule/detail/6497"
+                "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
+                "url": "https://not-equal-me.jp/schedule/detail/7873"
             },
             {
                 "group": "nearly_equal",
@@ -626,8 +626,20 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
+                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
+                "url": "https://not-equal-me.jp/schedule/detail/6289"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
                 "title": "Maison de FLEUR × 尾木波菜、鈴木瞳美コラボレーションアイテム発売記念インスタライブ※尾木波菜、鈴木瞳美",
                 "url": "https://not-equal-me.jp/schedule/detail/8391"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7392"
             },
             {
                 "group": "nearly_equal",
@@ -824,6 +836,12 @@
                 "category": "ライブ/イベント",
                 "title": "「≠ME GRAND CONCERT」東京都・TOYOTA ARENA TOKYO",
                 "url": "https://not-equal-me.jp/schedule/detail/8030"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "「Merveille vol.010」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/8439"
             },
             {
                 "group": "nearly_equal",
