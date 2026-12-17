@@ -844,6 +844,12 @@
         "weekday": "木",
         "events": [
             {
+                "group": "equal",
+                "category": "メディア",
+                "title": "日本テレビ系「ぐるぐるナインティナイン年末SP」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12562"
+            },
+            {
                 "group": "not_equal",
                 "category": "ライブ/イベント",
                 "title": "「≠ME GRAND CONCERT」東京都・TOYOTA ARENA TOKYO",
@@ -872,14 +878,14 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
-                "url": "https://equal-love.jp/schedule/detail/12503"
+                "title": "Artistspoken「イマフレランチ」※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/10752"
             },
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "Artistspoken「イマフレランチ」※大場花菜",
-                "url": "https://equal-love.jp/schedule/detail/10752"
+                "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12503"
             },
             {
                 "group": "nearly_equal",
