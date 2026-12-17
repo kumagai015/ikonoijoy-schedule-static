@@ -6,6 +6,12 @@
         "weekday": "金",
         "events": [
             {
+                "group": "equal",
+                "category": "メディア",
+                "title": "ABCテレビ・テレビ朝日系「芸能人格付けチェック！2027お正月スペシャル」※大谷映美里、齋藤樹愛羅、佐々木舞香、髙松瞳、野口衣織、山本杏奈",
+                "url": "https://equal-love.jp/schedule/detail/12534"
+            },
+            {
                 "group": "not_equal",
                 "category": "メディア",
                 "title": "フジテレビ系「クイズ＄ミリオネア」※蟹沢萌子、櫻井もも、鈴木瞳美、冨田菜々風、永田詩央里",
