@@ -462,14 +462,14 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "TELASAオリジナル「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
-                "url": "https://equal-love.jp/schedule/detail/12469"
+                "title": "NHK総合「Venue101」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12523"
             },
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "NHK総合「Venue101」※＝LOVE",
-                "url": "https://equal-love.jp/schedule/detail/12523"
+                "title": "TELASAオリジナル「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
+                "url": "https://equal-love.jp/schedule/detail/12469"
             },
             {
                 "group": "not_equal",
@@ -655,6 +655,12 @@
         "date": "17",
         "weekday": "木",
         "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "「S Cawaii! 2027年2月号」※音嶋莉沙",
+                "url": "https://equal-love.jp/schedule/detail/10700"
+            },
             {
                 "group": "not_equal",
                 "category": "メディア",
