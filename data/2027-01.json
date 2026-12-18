@@ -128,6 +128,12 @@
                 "url": "https://not-equal-me.jp/schedule/detail/8026"
             },
             {
+                "group": "not_equal",
+                "category": "ライブ/イベント",
+                "title": "グループお見送り会※林澪花、宮野陽菜、吉野心春",
+                "url": "https://not-equal-me.jp/schedule/detail/8443"
+            },
+            {
                 "group": "nearly_equal",
                 "category": "握手会",
                 "title": "≒JOY 6thシングル発売記念 個別お話し会",
@@ -182,7 +188,14 @@
         "month": 1,
         "date": "16",
         "weekday": "土",
-        "events": []
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "ライブ/イベント",
+                "title": "≠ME 13thシングル 「君の青に成る」発売記念リリースイベント",
+                "url": "https://not-equal-me.jp/schedule/detail/8445"
+            }
+        ]
     },
     "17": {
         "year": 2027,
@@ -259,7 +272,14 @@
         "month": 1,
         "date": "23",
         "weekday": "土",
-        "events": []
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "ライブ/イベント",
+                "title": "≠ME 13thシングル 「君の青に成る」発売記念リリースイベント",
+                "url": "https://not-equal-me.jp/schedule/detail/8446"
+            }
+        ]
     },
     "24": {
         "year": 2027,
@@ -329,13 +349,27 @@
         "month": 1,
         "date": "30",
         "weekday": "土",
-        "events": []
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "ライブ/イベント",
+                "title": "≠ME 13thシングル「君の青に成る」発売記念スペシャルリリースイベント",
+                "url": "https://not-equal-me.jp/schedule/detail/8449"
+            }
+        ]
     },
     "31": {
         "year": 2027,
         "month": 1,
         "date": "31",
         "weekday": "日",
-        "events": []
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "ライブ/イベント",
+                "title": "≠ME 13thシングル 「君の青に成る」発売記念リリースイベント",
+                "url": "https://not-equal-me.jp/schedule/detail/8447"
+            }
+        ]
     }
 }
