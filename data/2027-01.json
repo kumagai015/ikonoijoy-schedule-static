@@ -30,7 +30,14 @@
         "month": 1,
         "date": "2",
         "weekday": "土",
-        "events": []
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "カンテレ・フジテレビ系「さんまのまんま 43年目突入！大新年会SP」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12564"
+            }
+        ]
     },
     "3": {
         "year": 2027,
