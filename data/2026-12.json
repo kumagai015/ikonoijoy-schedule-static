@@ -626,12 +626,6 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
-                "url": "https://not-equal-me.jp/schedule/detail/6289"
-            },
-            {
-                "group": "not_equal",
-                "category": "メディア",
                 "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
                 "url": "https://not-equal-me.jp/schedule/detail/7392"
             },
@@ -640,6 +634,12 @@
                 "category": "メディア",
                 "title": "Maison de FLEUR × 尾木波菜、鈴木瞳美コラボレーションアイテム発売記念インスタライブ※尾木波菜、鈴木瞳美",
                 "url": "https://not-equal-me.jp/schedule/detail/8391"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
+                "url": "https://not-equal-me.jp/schedule/detail/6289"
             },
             {
                 "group": "nearly_equal",
@@ -740,26 +740,20 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "テレビ朝日「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
-                "url": "https://equal-love.jp/schedule/detail/10689"
+                "title": "フジテレビ「PITARI」※野口衣織",
+                "url": "https://equal-love.jp/schedule/detail/12536"
             },
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "フジテレビ「PITARI」※野口衣織",
-                "url": "https://equal-love.jp/schedule/detail/12536"
+                "title": "テレビ朝日「アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～」",
+                "url": "https://equal-love.jp/schedule/detail/10689"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
                 "title": "TBS系「王様のブランチ」※尾木波菜",
                 "url": "https://not-equal-me.jp/schedule/detail/8413"
-            },
-            {
-                "group": "not_equal",
-                "category": "メディア",
-                "title": "KNBテレビ「TGC TOYAMA 2026 〜新アリーナで叶う 夢のステージ〜」※≠ME",
-                "url": "https://not-equal-me.jp/schedule/detail/8441"
             },
             {
                 "group": "not_equal",
@@ -772,6 +766,12 @@
                 "category": "メディア",
                 "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
                 "url": "https://not-equal-me.jp/schedule/detail/6498"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "KNBテレビ「TGC TOYAMA 2026 〜新アリーナで叶う 夢のステージ〜」※≠ME",
+                "url": "https://not-equal-me.jp/schedule/detail/8441"
             },
             {
                 "group": "nearly_equal",
@@ -802,14 +802,14 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "FM NACK5『＝LOVE大場花菜の「はなまる！」』※大場花菜",
-                "url": "https://equal-love.jp/schedule/detail/12312"
+                "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※齋藤樹愛羅",
+                "url": "https://equal-love.jp/schedule/detail/11194"
             },
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※齋藤樹愛羅",
-                "url": "https://equal-love.jp/schedule/detail/11194"
+                "title": "FM NACK5『＝LOVE大場花菜の「はなまる！」』※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/12312"
             },
             {
                 "group": "not_equal",
@@ -890,12 +890,6 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "小学館「美的 2027年2月号」※＝LOVE",
-                "url": "https://equal-love.jp/schedule/detail/12393"
-            },
-            {
-                "group": "equal",
-                "category": "メディア",
                 "title": "フジテレビ・FODプレミアム「キミはもっと＝LOVEを愛せるか!!!」※＝LOVE",
                 "url": "https://equal-love.jp/schedule/detail/11690"
             },
@@ -904,6 +898,12 @@
                 "category": "メディア",
                 "title": "光文社「FLASH」※瀧脇笙古",
                 "url": "https://equal-love.jp/schedule/detail/12513"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "小学館「美的 2027年2月号」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12393"
             },
             {
                 "group": "not_equal",
@@ -934,6 +934,12 @@
             {
                 "group": "equal",
                 "category": "メディア",
+                "title": "「オリコンニュース」※佐々木舞香、山本杏奈",
+                "url": "https://equal-love.jp/schedule/detail/12582"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
                 "title": "テレビ朝日系「くりぃむクイズ ミラクル9」※音嶋莉沙、瀧脇笙古",
                 "url": "https://equal-love.jp/schedule/detail/12531"
             },
@@ -942,6 +948,12 @@
                 "category": "メディア",
                 "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
                 "url": "https://not-equal-me.jp/schedule/detail/6290"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7393"
             },
             {
                 "group": "nearly_equal",
@@ -965,15 +977,15 @@
             },
             {
                 "group": "not_equal",
-                "category": "メディア",
-                "title": "「Merveille vol.010」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/8439"
-            },
-            {
-                "group": "not_equal",
                 "category": "ライブ/イベント",
                 "title": "「≠ME GRAND CONCERT」東京都・TOYOTA ARENA TOKYO",
                 "url": "https://not-equal-me.jp/schedule/detail/8030"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "「Merveille vol.010」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/8439"
             },
             {
                 "group": "nearly_equal",
@@ -998,12 +1010,6 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "Artistspoken「イマフレランチ」※大場花菜",
-                "url": "https://equal-love.jp/schedule/detail/10752"
-            },
-            {
-                "group": "equal",
-                "category": "メディア",
                 "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
                 "url": "https://equal-love.jp/schedule/detail/12559"
             },
@@ -1018,6 +1024,12 @@
                 "category": "メディア",
                 "title": "テレビ朝日(関東地区のみ)「とっておきのクリスマスプレゼント！GIFT ～Girls Idol Festival Tokyo～ ダイジェスト」※＝LOVE",
                 "url": "https://equal-love.jp/schedule/detail/12575"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "Artistspoken「イマフレランチ」※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/10752"
             },
             {
                 "group": "nearly_equal",
