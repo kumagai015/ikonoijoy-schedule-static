@@ -758,8 +758,8 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
-                "url": "https://not-equal-me.jp/schedule/detail/7874"
+                "title": "KNBテレビ「TGC TOYAMA 2026 〜新アリーナで叶う 夢のステージ〜」※≠ME",
+                "url": "https://not-equal-me.jp/schedule/detail/8441"
             },
             {
                 "group": "not_equal",
@@ -770,8 +770,8 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "KNBテレビ「TGC TOYAMA 2026 〜新アリーナで叶う 夢のステージ〜」※≠ME",
-                "url": "https://not-equal-me.jp/schedule/detail/8441"
+                "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
+                "url": "https://not-equal-me.jp/schedule/detail/7874"
             },
             {
                 "group": "nearly_equal",
@@ -946,14 +946,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
-                "url": "https://not-equal-me.jp/schedule/detail/6290"
+                "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7393"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "BS日テレ「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/7393"
+                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
+                "url": "https://not-equal-me.jp/schedule/detail/6290"
             },
             {
                 "group": "nearly_equal",
@@ -983,15 +983,15 @@
             },
             {
                 "group": "not_equal",
-                "category": "ライブ/イベント",
-                "title": "「≠ME GRAND CONCERT」東京都・TOYOTA ARENA TOKYO",
-                "url": "https://not-equal-me.jp/schedule/detail/8030"
-            },
-            {
-                "group": "not_equal",
                 "category": "メディア",
                 "title": "「Merveille vol.010」※櫻井もも",
                 "url": "https://not-equal-me.jp/schedule/detail/8439"
+            },
+            {
+                "group": "not_equal",
+                "category": "ライブ/イベント",
+                "title": "「≠ME GRAND CONCERT」東京都・TOYOTA ARENA TOKYO",
+                "url": "https://not-equal-me.jp/schedule/detail/8030"
             },
             {
                 "group": "nearly_equal",
@@ -1036,6 +1036,12 @@
                 "category": "メディア",
                 "title": "Artistspoken「イマフレランチ」※大場花菜",
                 "url": "https://equal-love.jp/schedule/detail/10752"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "フジテレビ「めざましテレビ」※尾木波菜",
+                "url": "https://not-equal-me.jp/schedule/detail/8460"
             },
             {
                 "group": "nearly_equal",
