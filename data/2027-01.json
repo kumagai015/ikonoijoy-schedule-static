@@ -12,6 +12,12 @@
                 "url": "https://equal-love.jp/schedule/detail/12534"
             },
             {
+                "group": "equal",
+                "category": "メディア",
+                "title": "読売テレビ・日本テレビ系「上沼×サンドの最幸運グランプリ2027」※野口衣織",
+                "url": "https://equal-love.jp/schedule/detail/12587"
+            },
+            {
                 "group": "not_equal",
                 "category": "メディア",
                 "title": "フジテレビ系「クイズ＄ミリオネア」※蟹沢萌子、櫻井もも、鈴木瞳美、冨田菜々風、永田詩央里",
@@ -77,7 +83,14 @@
         "month": 1,
         "date": "5",
         "weekday": "火",
-        "events": []
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "TBS系「ラヴィット！」火曜シーズンレギュラー※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/8466"
+            }
+        ]
     },
     "6": {
         "year": 2027,
