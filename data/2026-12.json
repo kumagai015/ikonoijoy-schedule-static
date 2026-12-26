@@ -20,14 +20,14 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "「音楽ナタリー」※≒JOY",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4169"
+                "title": "SHOWROOM「火曜はじょ〜いドン！」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/2763"
             },
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "SHOWROOM「火曜はじょ〜いドン！」",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/2763"
+                "title": "「音楽ナタリー」※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4169"
             }
         ]
     },
@@ -260,14 +260,8 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4002"
-            },
-            {
-                "group": "nearly_equal",
-                "category": "メディア",
-                "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4172"
+                "title": "TOKAI RADIO「OH! MY CHANNEL!」※天野香乃愛、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4176"
             },
             {
                 "group": "nearly_equal",
@@ -278,8 +272,14 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "TOKAI RADIO「OH! MY CHANNEL!」※天野香乃愛、江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4176"
+                "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4002"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4172"
             }
         ]
     },
@@ -336,14 +336,8 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "関西テレビ「ピーチケパーチケ」 ※≒JOY",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4180"
-            },
-            {
-                "group": "nearly_equal",
-                "category": "メディア",
-                "title": "TBSラジオ「こねくと」※市原愛弓、江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4182"
+                "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4140"
             },
             {
                 "group": "nearly_equal",
@@ -354,8 +348,14 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "ミュージック・ジャパンTV 「≒JOY スペシャル vol.5」※≒JOY",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4140"
+                "title": "関西テレビ「ピーチケパーチケ」 ※≒JOY",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4180"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "TBSラジオ「こねくと」※市原愛弓、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4182"
             }
         ]
     },
@@ -1092,6 +1092,12 @@
                 "category": "メディア",
                 "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
                 "url": "https://not-equal-me.jp/schedule/detail/6499"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4061"
             }
         ]
     },
