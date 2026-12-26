@@ -216,6 +216,12 @@
         "weekday": "土",
         "events": [
             {
+                "group": "equal",
+                "category": "メディア",
+                "title": "日本テレビ「嗚呼!!みんなの動物園」※大谷映美里、髙松瞳",
+                "url": "https://equal-love.jp/schedule/detail/12593"
+            },
+            {
                 "group": "not_equal",
                 "category": "ライブ/イベント",
                 "title": "≠ME 13thシングル 「君の青に成る」発売記念リリースイベント",
