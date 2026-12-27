@@ -28,6 +28,12 @@
                 "category": "メディア",
                 "title": "ABSラジオ「≠ME永田詩央里のけれけれ‐新春90分スペシャル‐」※永田詩央里",
                 "url": "https://not-equal-me.jp/schedule/detail/8436"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "とちぎテレビ「魅せます！とちブラ ～とちぎブランド・ぶらり～　新春特別版」※落合希来里、本田珠由記",
+                "url": "https://not-equal-me.jp/schedule/detail/8490"
             }
         ]
     },
@@ -76,7 +82,14 @@
         "month": 1,
         "date": "4",
         "weekday": "月",
-        "events": []
+        "events": [
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "日本テレビ系「ウルトラマンDASH」※市原愛弓、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4256"
+            }
+        ]
     },
     "5": {
         "year": 2027,
