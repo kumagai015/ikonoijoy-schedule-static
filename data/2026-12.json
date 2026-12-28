@@ -72,20 +72,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "フジテレビ「くりぃむトーク！超体験!?グランプリ」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/8120"
-            },
-            {
-                "group": "not_equal",
-                "category": "メディア",
-                "title": "ニッポン放送「日清製粉ウェルナ presents ≠ME 蟹沢萌子のごほうびラジオ」",
-                "url": "https://not-equal-me.jp/schedule/detail/7774"
-            },
-            {
-                "group": "not_equal",
-                "category": "メディア",
                 "title": "dazzlin × 谷崎早耶コラボレーションアイテム発売記念インスタライブ※谷崎早耶",
                 "url": "https://not-equal-me.jp/schedule/detail/8271"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "フジテレビ「くりぃむトーク！超体験!?グランプリ」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/8120"
             },
             {
                 "group": "not_equal",
@@ -98,6 +92,12 @@
                 "category": "メディア",
                 "title": "TBS系「ニンゲン観察バラエティ モニタリング」※櫻井もも",
                 "url": "https://not-equal-me.jp/schedule/detail/8282"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "ニッポン放送「日清製粉ウェルナ presents ≠ME 蟹沢萌子のごほうびラジオ」",
+                "url": "https://not-equal-me.jp/schedule/detail/7774"
             }
         ]
     },
@@ -122,6 +122,12 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
+                "title": "KNBテレビ「ワンエフ」※≠ME",
+                "url": "https://not-equal-me.jp/schedule/detail/8373"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
                 "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
                 "url": "https://not-equal-me.jp/schedule/detail/7581"
             },
@@ -130,12 +136,6 @@
                 "category": "メディア",
                 "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
                 "url": "https://not-equal-me.jp/schedule/detail/6565"
-            },
-            {
-                "group": "not_equal",
-                "category": "メディア",
-                "title": "KNBテレビ「ワンエフ」※≠ME",
-                "url": "https://not-equal-me.jp/schedule/detail/8373"
             },
             {
                 "group": "nearly_equal",
@@ -216,14 +216,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "BSフジ「Trailblazers～次なる日本の革新者たち～」※蟹沢萌子",
-                "url": "https://not-equal-me.jp/schedule/detail/7542"
+                "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7152"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/7152"
+                "title": "BSフジ「Trailblazers～次なる日本の革新者たち～」※蟹沢萌子",
+                "url": "https://not-equal-me.jp/schedule/detail/7542"
             },
             {
                 "group": "nearly_equal",
@@ -260,6 +260,12 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
+                "title": "TOKAI RADIO「OH! MY CHANNEL!」※天野香乃愛、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4176"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
                 "title": "FM AICHI「AFTERNOON COLORS」※天野香乃愛、江角怜音",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/4174"
             },
@@ -268,12 +274,6 @@
                 "category": "メディア",
                 "title": "東海テレビ 「スイッチ！」 ※天野香乃愛、江角怜音",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/4172"
-            },
-            {
-                "group": "nearly_equal",
-                "category": "メディア",
-                "title": "TOKAI RADIO「OH! MY CHANNEL!」※天野香乃愛、江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4176"
             },
             {
                 "group": "nearly_equal",
@@ -312,8 +312,8 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "フジテレビ「めざましテレビ」※林澪花、宮野陽菜、吉野心春",
-                "url": "https://not-equal-me.jp/schedule/detail/8393"
+                "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
+                "url": "https://not-equal-me.jp/schedule/detail/8113"
             },
             {
                 "group": "not_equal",
@@ -324,14 +324,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
-                "url": "https://not-equal-me.jp/schedule/detail/6288"
+                "title": "フジテレビ「めざましテレビ」※林澪花、宮野陽菜、吉野心春",
+                "url": "https://not-equal-me.jp/schedule/detail/8393"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "フジテレビ系列「2026FNS歌謡祭第2夜」※≠ME",
-                "url": "https://not-equal-me.jp/schedule/detail/8113"
+                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
+                "url": "https://not-equal-me.jp/schedule/detail/6288"
             },
             {
                 "group": "nearly_equal",
@@ -342,8 +342,8 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "「BOMB 1月号」※逢田珠里依、藤沢莉子",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4206"
+                "title": "TBSラジオ「こねくと」※市原愛弓、江角怜音",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4182"
             },
             {
                 "group": "nearly_equal",
@@ -354,8 +354,8 @@
             {
                 "group": "nearly_equal",
                 "category": "メディア",
-                "title": "TBSラジオ「こねくと」※市原愛弓、江角怜音",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/4182"
+                "title": "「BOMB 1月号」※逢田珠里依、藤沢莉子",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4206"
             }
         ]
     },
@@ -418,14 +418,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "「音楽ナタリー」※尾木波菜、鈴木瞳美、永田詩央里",
-                "url": "https://not-equal-me.jp/schedule/detail/8420"
+                "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
+                "url": "https://not-equal-me.jp/schedule/detail/6566"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
-                "url": "https://not-equal-me.jp/schedule/detail/6566"
+                "title": "「音楽ナタリー」※尾木波菜、鈴木瞳美、永田詩央里",
+                "url": "https://not-equal-me.jp/schedule/detail/8420"
             },
             {
                 "group": "not_equal",
@@ -474,14 +474,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
-                "url": "https://not-equal-me.jp/schedule/detail/7873"
+                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+                "url": "https://not-equal-me.jp/schedule/detail/6497"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
-                "url": "https://not-equal-me.jp/schedule/detail/6497"
+                "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
+                "url": "https://not-equal-me.jp/schedule/detail/7873"
             },
             {
                 "group": "nearly_equal",
@@ -529,15 +529,15 @@
             },
             {
                 "group": "nearly_equal",
-                "category": "握手会",
-                "title": "≒JOY 6thシングル発売記念 オンライン個別お話し会",
-                "url": "https://nearly-equal-joy.jp/schedule/detail/3978"
-            },
-            {
-                "group": "nearly_equal",
                 "category": "メディア",
                 "title": "MBSラジオ「アッパレやってまーす！～日曜日です～」※江角怜音",
                 "url": "https://nearly-equal-joy.jp/schedule/detail/4020"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "握手会",
+                "title": "≒JOY 6thシングル発売記念 オンライン個別お話し会",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/3978"
             }
         ]
     },
@@ -594,14 +594,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "双葉社「EX大衆1・2月合併号」※落合希来里",
-                "url": "https://not-equal-me.jp/schedule/detail/8117"
+                "title": "SHOWROOM「のいみーのいみ。」",
+                "url": "https://not-equal-me.jp/schedule/detail/6235"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "SHOWROOM「のいみーのいみ。」",
-                "url": "https://not-equal-me.jp/schedule/detail/6235"
+                "title": "双葉社「EX大衆1・2月合併号」※落合希来里",
+                "url": "https://not-equal-me.jp/schedule/detail/8117"
             },
             {
                 "group": "nearly_equal",
@@ -626,8 +626,8 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "Maison de FLEUR × 尾木波菜、鈴木瞳美コラボレーションアイテム発売記念インスタライブ※尾木波菜、鈴木瞳美",
-                "url": "https://not-equal-me.jp/schedule/detail/8391"
+                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
+                "url": "https://not-equal-me.jp/schedule/detail/6289"
             },
             {
                 "group": "not_equal",
@@ -638,8 +638,8 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "mellow-fan・ABCラジオ「ノイミーステーション」",
-                "url": "https://not-equal-me.jp/schedule/detail/6289"
+                "title": "Maison de FLEUR × 尾木波菜、鈴木瞳美コラボレーションアイテム発売記念インスタライブ※尾木波菜、鈴木瞳美",
+                "url": "https://not-equal-me.jp/schedule/detail/8391"
             },
             {
                 "group": "nearly_equal",
@@ -708,14 +708,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
-                "url": "https://not-equal-me.jp/schedule/detail/6567"
+                "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7583"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "TOKYO MX「≠ME 櫻井ももの 夢カラセッション♪」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/7583"
+                "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
+                "url": "https://not-equal-me.jp/schedule/detail/6567"
             },
             {
                 "group": "nearly_equal",
@@ -814,8 +814,8 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
-                "url": "https://not-equal-me.jp/schedule/detail/6372"
+                "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/7154"
             },
             {
                 "group": "not_equal",
@@ -826,8 +826,8 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/7154"
+                "title": "MBSラジオ「イマドキッキャンパスナイト」※谷崎早耶",
+                "url": "https://not-equal-me.jp/schedule/detail/6372"
             },
             {
                 "group": "nearly_equal",
@@ -1040,14 +1040,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "フジテレビ「めざましテレビ」※尾木波菜",
-                "url": "https://not-equal-me.jp/schedule/detail/8460"
+                "title": "TBSチャンネル1「≠MissionE」#4",
+                "url": "https://not-equal-me.jp/schedule/detail/8432"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "TBSチャンネル1「≠MissionE」#4",
-                "url": "https://not-equal-me.jp/schedule/detail/8432"
+                "title": "フジテレビ「めざましテレビ」※尾木波菜",
+                "url": "https://not-equal-me.jp/schedule/detail/8460"
             },
             {
                 "group": "not_equal",
@@ -1084,14 +1084,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
-                "url": "https://not-equal-me.jp/schedule/detail/7875"
+                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+                "url": "https://not-equal-me.jp/schedule/detail/6499"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
-                "url": "https://not-equal-me.jp/schedule/detail/6499"
+                "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
+                "url": "https://not-equal-me.jp/schedule/detail/7875"
             },
             {
                 "group": "nearly_equal",
@@ -1180,6 +1180,18 @@
                 "category": "メディア",
                 "title": "読売テレビ「元日午後２時２０分からは上沼×サンドの最幸運GP」※野口衣織",
                 "url": "https://equal-love.jp/schedule/detail/12607"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "「ORICON BiZ online」「オリコンニュース」※蟹沢萌子、林澪花、宮野陽菜、吉野心春",
+                "url": "https://not-equal-me.jp/schedule/detail/8488"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "MBSラジオ「ヤングタウンA月曜日」※山野愛月",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4005"
             }
         ]
     },
@@ -1276,6 +1288,12 @@
                 "category": "メディア",
                 "title": "TBS系「CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027」※≠ME",
                 "url": "https://not-equal-me.jp/schedule/detail/8457"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "公式YouTubeチャンネル「イコラブ ノイミー ニアジョイ チャンネル」『≠ME 14⼈体制で初⽣配信！⼤晦⽇スペシャル！』※≠ME",
+                "url": "https://not-equal-me.jp/schedule/detail/8494"
             },
             {
                 "group": "nearly_equal",
