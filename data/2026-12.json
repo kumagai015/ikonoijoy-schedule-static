@@ -1010,20 +1010,14 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "テレビ朝日(関東地区のみ)「とっておきのクリスマスプレゼント！GIFT ～Girls Idol Festival Tokyo～ ダイジェスト」※＝LOVE",
-                "url": "https://equal-love.jp/schedule/detail/12575"
-            },
-            {
-                "group": "equal",
-                "category": "メディア",
                 "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
                 "url": "https://equal-love.jp/schedule/detail/12601"
             },
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "NHK総合「おはよう日本」※＝LOVE",
-                "url": "https://equal-love.jp/schedule/detail/12571"
+                "title": "「PECHE012」※音嶋莉沙、齋藤樹愛羅、諸橋沙夏",
+                "url": "https://equal-love.jp/schedule/detail/12543"
             },
             {
                 "group": "equal",
@@ -1034,8 +1028,14 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "「PECHE012」※音嶋莉沙、齋藤樹愛羅、諸橋沙夏",
-                "url": "https://equal-love.jp/schedule/detail/12543"
+                "title": "テレビ朝日(関東地区のみ)「とっておきのクリスマスプレゼント！GIFT ～Girls Idol Festival Tokyo～ ダイジェスト」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12575"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "NHK総合「おはよう日本」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12571"
             },
             {
                 "group": "not_equal",
@@ -1110,12 +1110,6 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※齋藤樹愛羅",
-                "url": "https://equal-love.jp/schedule/detail/11195"
-            },
-            {
-                "group": "equal",
-                "category": "メディア",
                 "title": "TBS系「坂上&指原のつぶれない店」※大谷映美里",
                 "url": "https://equal-love.jp/schedule/detail/12415"
             },
@@ -1124,6 +1118,12 @@
                 "category": "メディア",
                 "title": "FM NACK5『＝LOVE大場花菜の「はなまる！」』※大場花菜",
                 "url": "https://equal-love.jp/schedule/detail/12313"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "文化放送「＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡」※齋藤樹愛羅",
+                "url": "https://equal-love.jp/schedule/detail/11195"
             },
             {
                 "group": "not_equal",
@@ -1166,12 +1166,6 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "ニッポン放送「＝LOVEのイコラフ」",
-                "url": "https://equal-love.jp/schedule/detail/10457"
-            },
-            {
-                "group": "equal",
-                "category": "メディア",
                 "title": "日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
                 "url": "https://equal-love.jp/schedule/detail/12585"
             },
@@ -1180,6 +1174,12 @@
                 "category": "メディア",
                 "title": "読売テレビ「元日午後２時２０分からは上沼×サンドの最幸運GP」※野口衣織",
                 "url": "https://equal-love.jp/schedule/detail/12607"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "ニッポン放送「＝LOVEのイコラフ」",
+                "url": "https://equal-love.jp/schedule/detail/10457"
             },
             {
                 "group": "not_equal",
@@ -1204,6 +1204,12 @@
             {
                 "group": "equal",
                 "category": "メディア",
+                "title": "YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#5※野口衣織",
+                "url": "https://equal-love.jp/schedule/detail/12545"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
                 "title": "NHK総合「Venue101」再放送※＝LOVE",
                 "url": "https://equal-love.jp/schedule/detail/12603"
             },
@@ -1212,12 +1218,6 @@
                 "category": "メディア",
                 "title": "読売テレビ「元日午後２時２０分からは上沼×サンドの最幸運GP」※野口衣織",
                 "url": "https://equal-love.jp/schedule/detail/12608"
-            },
-            {
-                "group": "equal",
-                "category": "メディア",
-                "title": "YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#5※野口衣織",
-                "url": "https://equal-love.jp/schedule/detail/12545"
             }
         ]
     },
@@ -1268,20 +1268,26 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "TBS系「CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027」※＝LOVE",
-                "url": "https://equal-love.jp/schedule/detail/12578"
-            },
-            {
-                "group": "equal",
-                "category": "メディア",
                 "title": "NHK「第77回NHK紅白歌合戦」※＝LOVE",
                 "url": "https://equal-love.jp/schedule/detail/12573"
             },
             {
                 "group": "equal",
                 "category": "メディア",
+                "title": "TBS系「CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12578"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
                 "title": "読売テレビ「元日午後２時２０分からは上沼×サンドの最幸運GP」※野口衣織",
                 "url": "https://equal-love.jp/schedule/detail/12610"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "NHK総合「まもなく紅白！今年もすごいぞスペシャル2026」※＝LOVE",
+                "url": "https://equal-love.jp/schedule/detail/12631"
             },
             {
                 "group": "not_equal",
