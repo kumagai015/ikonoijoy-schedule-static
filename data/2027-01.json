@@ -98,6 +98,12 @@
         "weekday": "火",
         "events": [
             {
+                "group": "equal",
+                "category": "メディア",
+                "title": "NHK福島放送局「はまなかあいづTODAY」※諸橋沙夏",
+                "url": "https://equal-love.jp/schedule/detail/12538"
+            },
+            {
                 "group": "not_equal",
                 "category": "メディア",
                 "title": "TBS系「ラヴィット！」火曜シーズンレギュラー※櫻井もも",
