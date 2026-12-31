@@ -8,14 +8,20 @@
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "ABCテレビ・テレビ朝日系「芸能人格付けチェック！2027お正月スペシャル」※大谷映美里、齋藤樹愛羅、佐々木舞香、髙松瞳、野口衣織、山本杏奈",
-                "url": "https://equal-love.jp/schedule/detail/12534"
+                "title": "読売テレビ・日本テレビ系「上沼×サンドの最幸運グランプリ2027」※野口衣織",
+                "url": "https://equal-love.jp/schedule/detail/12587"
             },
             {
                 "group": "equal",
                 "category": "メディア",
-                "title": "読売テレビ・日本テレビ系「上沼×サンドの最幸運グランプリ2027」※野口衣織",
-                "url": "https://equal-love.jp/schedule/detail/12587"
+                "title": "Artistspoken「イマフレランチ」※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/12106"
+            },
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "ABCテレビ・テレビ朝日系「芸能人格付けチェック！2027お正月スペシャル」※大谷映美里、齋藤樹愛羅、佐々木舞香、髙松瞳、野口衣織、山本杏奈",
+                "url": "https://equal-love.jp/schedule/detail/12534"
             },
             {
                 "group": "not_equal",
@@ -34,6 +40,12 @@
                 "category": "メディア",
                 "title": "フジテレビ系「クイズ＄ミリオネア」※蟹沢萌子、櫻井もも、鈴木瞳美、冨田菜々風、永田詩央里",
                 "url": "https://not-equal-me.jp/schedule/detail/8423"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/3914"
             },
             {
                 "group": "nearly_equal",
@@ -90,6 +102,12 @@
         "weekday": "月",
         "events": [
             {
+                "group": "equal",
+                "category": "メディア",
+                "title": "ニッポン放送「＝LOVEのイコラフ」",
+                "url": "https://equal-love.jp/schedule/detail/11965"
+            },
+            {
                 "group": "nearly_equal",
                 "category": "メディア",
                 "title": "日本テレビ系「ウルトラマンDASH」※市原愛弓、江角怜音",
@@ -129,7 +147,14 @@
         "month": 1,
         "date": "7",
         "weekday": "木",
-        "events": []
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "SHOWROOM『＝LOVE 山本杏奈の「教えて、花便り」』",
+                "url": "https://equal-love.jp/schedule/detail/12017"
+            }
+        ]
     },
     "8": {
         "year": 2027,
@@ -137,6 +162,12 @@
         "date": "8",
         "weekday": "金",
         "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "Artistspoken「イマフレランチ」※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/12107"
+            },
             {
                 "group": "not_equal",
                 "category": "メディア",
@@ -148,6 +179,12 @@
                 "category": "メディア",
                 "title": "「月刊アニメディア2027年2月号」※尾木波菜、鈴木瞳美、永田詩央里",
                 "url": "https://not-equal-me.jp/schedule/detail/8387"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/3915"
             }
         ]
     },
@@ -179,6 +216,12 @@
         "weekday": "月",
         "events": [
             {
+                "group": "equal",
+                "category": "メディア",
+                "title": "ニッポン放送「＝LOVEのイコラフ」",
+                "url": "https://equal-love.jp/schedule/detail/11966"
+            },
+            {
                 "group": "not_equal",
                 "category": "握手会",
                 "title": "≠ME 7th ANNIVERSARY PREMIUM CONCERTノイミー盤発売記念「スペシャルツーショット撮影会」＆「≠MEオリジナルポストカードサイン会」",
@@ -203,7 +246,14 @@
         "month": 1,
         "date": "12",
         "weekday": "火",
-        "events": []
+        "events": [
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "SHOWROOM「火曜はじょ〜いドン！」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4147"
+            }
+        ]
     },
     "13": {
         "year": 2027,
@@ -238,7 +288,20 @@
         "month": 1,
         "date": "15",
         "weekday": "金",
-        "events": []
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "Artistspoken「イマフレランチ」※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/12108"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/3916"
+            }
+        ]
     },
     "16": {
         "year": 2027,
@@ -272,7 +335,14 @@
         "month": 1,
         "date": "18",
         "weekday": "月",
-        "events": []
+        "events": [
+            {
+                "group": "equal",
+                "category": "メディア",
+                "title": "ニッポン放送「＝LOVEのイコラフ」",
+                "url": "https://equal-love.jp/schedule/detail/11967"
+            }
+        ]
     },
     "19": {
         "year": 2027,
@@ -323,10 +393,22 @@
         "weekday": "金",
         "events": [
             {
+                "group": "equal",
+                "category": "メディア",
+                "title": "Artistspoken「イマフレランチ」※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/12109"
+            },
+            {
                 "group": "not_equal",
                 "category": "メディア",
                 "title": "新作映画『アイカツスターズ！～星々のProgress～』※尾木波菜、鈴木瞳美、永田詩央里",
                 "url": "https://not-equal-me.jp/schedule/detail/8384"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/3917"
             }
         ]
     },
@@ -365,6 +447,12 @@
         "weekday": "月",
         "events": [
             {
+                "group": "equal",
+                "category": "メディア",
+                "title": "ニッポン放送「＝LOVEのイコラフ」",
+                "url": "https://equal-love.jp/schedule/detail/11968"
+            },
+            {
                 "group": "nearly_equal",
                 "category": "握手会",
                 "title": "≒JOY 4周年コンサート「≒JOY 4th ANNIVERSARY PREMIUM CONCERT」 発売記念オンライン個別サイン会",
@@ -400,10 +488,22 @@
         "weekday": "金",
         "events": [
             {
+                "group": "equal",
+                "category": "メディア",
+                "title": "Artistspoken「イマフレランチ」※大場花菜",
+                "url": "https://equal-love.jp/schedule/detail/12110"
+            },
+            {
                 "group": "not_equal",
                 "category": "メディア",
                 "title": "「シャインポスト　ひまわりシンフォニー　ドラマＣＤ　Vol.１」※櫻井もも",
                 "url": "https://not-equal-me.jp/schedule/detail/7752"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "FM NACK5「≒JOYのラジオで夜ふかし」",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/3918"
             }
         ]
     },
