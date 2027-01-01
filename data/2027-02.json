@@ -1,0 +1,294 @@
+{
+    "1": {
+        "year": 2027,
+        "month": 2,
+        "date": "1",
+        "weekday": "月",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "ライブ/イベント",
+                "title": "2027年2月3日（水）発売　≠ME 13thシングル「君の青に成る」ノイミー盤発売記念イベント",
+                "url": "https://not-equal-me.jp/schedule/detail/8496"
+            }
+        ]
+    },
+    "2": {
+        "year": 2027,
+        "month": 2,
+        "date": "2",
+        "weekday": "火",
+        "events": []
+    },
+    "3": {
+        "year": 2027,
+        "month": 2,
+        "date": "3",
+        "weekday": "水",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "リリース",
+                "title": "【発売日】≠ME 13thシングル『君の青に成る』",
+                "url": "https://not-equal-me.jp/schedule/detail/8395"
+            }
+        ]
+    },
+    "4": {
+        "year": 2027,
+        "month": 2,
+        "date": "4",
+        "weekday": "木",
+        "events": []
+    },
+    "5": {
+        "year": 2027,
+        "month": 2,
+        "date": "5",
+        "weekday": "金",
+        "events": []
+    },
+    "6": {
+        "year": 2027,
+        "month": 2,
+        "date": "6",
+        "weekday": "土",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "ライブ/イベント",
+                "title": "≠ME 13thシングル「君の青に成る」発売記念スペシャルリリースイベント",
+                "url": "https://not-equal-me.jp/schedule/detail/8450"
+            }
+        ]
+    },
+    "7": {
+        "year": 2027,
+        "month": 2,
+        "date": "7",
+        "weekday": "日",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "ライブ/イベント",
+                "title": "≠ME 13thシングル「君の青に成る」発売記念スペシャルリリースイベント",
+                "url": "https://not-equal-me.jp/schedule/detail/8451"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "握手会",
+                "title": "≒JOY 6thシングル発売記念 個別お話し会",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4230"
+            }
+        ]
+    },
+    "8": {
+        "year": 2027,
+        "month": 2,
+        "date": "8",
+        "weekday": "月",
+        "events": [
+            {
+                "group": "nearly_equal",
+                "category": "握手会",
+                "title": "≒JOY 4周年コンサート「≒JOY 4th ANNIVERSARY PREMIUM CONCERT」 発売記念オンライン個別サイン会",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4193"
+            }
+        ]
+    },
+    "9": {
+        "year": 2027,
+        "month": 2,
+        "date": "9",
+        "weekday": "火",
+        "events": []
+    },
+    "10": {
+        "year": 2027,
+        "month": 2,
+        "date": "10",
+        "weekday": "水",
+        "events": []
+    },
+    "11": {
+        "year": 2027,
+        "month": 2,
+        "date": "11",
+        "weekday": "木",
+        "events": []
+    },
+    "12": {
+        "year": 2027,
+        "month": 2,
+        "date": "12",
+        "weekday": "金",
+        "events": []
+    },
+    "13": {
+        "year": 2027,
+        "month": 2,
+        "date": "13",
+        "weekday": "土",
+        "events": []
+    },
+    "14": {
+        "year": 2027,
+        "month": 2,
+        "date": "14",
+        "weekday": "日",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "握手会",
+                "title": "2027年2月3日（水）発売　≠ME 13thシングル「君の青に成る」ノイミー盤発売記念イベント",
+                "url": "https://not-equal-me.jp/schedule/detail/8406"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "握手会",
+                "title": "≒JOY 6thシングル発売記念 ツーショット撮影会",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4231"
+            }
+        ]
+    },
+    "15": {
+        "year": 2027,
+        "month": 2,
+        "date": "15",
+        "weekday": "月",
+        "events": []
+    },
+    "16": {
+        "year": 2027,
+        "month": 2,
+        "date": "16",
+        "weekday": "火",
+        "events": []
+    },
+    "17": {
+        "year": 2027,
+        "month": 2,
+        "date": "17",
+        "weekday": "水",
+        "events": [
+            {
+                "group": "nearly_equal",
+                "category": "リリース",
+                "title": "【発売日】≒JOY 4周年コンサート「≒JOY 4th ANNIVERSARY PREMIUM CONCERT」 映像商品",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4197"
+            }
+        ]
+    },
+    "18": {
+        "year": 2027,
+        "month": 2,
+        "date": "18",
+        "weekday": "木",
+        "events": []
+    },
+    "19": {
+        "year": 2027,
+        "month": 2,
+        "date": "19",
+        "weekday": "金",
+        "events": []
+    },
+    "20": {
+        "year": 2027,
+        "month": 2,
+        "date": "20",
+        "weekday": "土",
+        "events": [
+            {
+                "group": "nearly_equal",
+                "category": "握手会",
+                "title": "≒JOY 6thシングル発売記念 オンライン個別お話し会",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/3981"
+            }
+        ]
+    },
+    "21": {
+        "year": 2027,
+        "month": 2,
+        "date": "21",
+        "weekday": "日",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "握手会",
+                "title": "2027年2月3日（水）発売　≠ME 13thシングル「君の青に成る」ノイミー盤発売記念イベント",
+                "url": "https://not-equal-me.jp/schedule/detail/8407"
+            }
+        ]
+    },
+    "22": {
+        "year": 2027,
+        "month": 2,
+        "date": "22",
+        "weekday": "月",
+        "events": []
+    },
+    "23": {
+        "year": 2027,
+        "month": 2,
+        "date": "23",
+        "weekday": "火",
+        "events": []
+    },
+    "24": {
+        "year": 2027,
+        "month": 2,
+        "date": "24",
+        "weekday": "水",
+        "events": [
+            {
+                "group": "equal",
+                "category": "ライブ/イベント",
+                "title": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」 愛知県・バンテリンドーム ナゴヤ",
+                "url": "https://equal-love.jp/schedule/detail/12276"
+            }
+        ]
+    },
+    "25": {
+        "year": 2027,
+        "month": 2,
+        "date": "25",
+        "weekday": "木",
+        "events": [
+            {
+                "group": "equal",
+                "category": "ライブ/イベント",
+                "title": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」 愛知県・バンテリンドーム ナゴヤ",
+                "url": "https://equal-love.jp/schedule/detail/12277"
+            }
+        ]
+    },
+    "26": {
+        "year": 2027,
+        "month": 2,
+        "date": "26",
+        "weekday": "金",
+        "events": []
+    },
+    "27": {
+        "year": 2027,
+        "month": 2,
+        "date": "27",
+        "weekday": "土",
+        "events": []
+    },
+    "28": {
+        "year": 2027,
+        "month": 2,
+        "date": "28",
+        "weekday": "日",
+        "events": [
+            {
+                "group": "not_equal",
+                "category": "握手会",
+                "title": "2027年2月3日（水）発売　≠ME 13thシングル「君の青に成る」ノイミー盤発売記念イベント",
+                "url": "https://not-equal-me.jp/schedule/detail/8401"
+            }
+        ]
+    }
+}
