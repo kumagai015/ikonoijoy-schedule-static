@@ -38,14 +38,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
-                "url": "https://not-equal-me.jp/schedule/detail/8128"
+                "title": "フジテレビ系「クイズ＄ミリオネア」※蟹沢萌子、櫻井もも、鈴木瞳美、冨田菜々風、永田詩央里",
+                "url": "https://not-equal-me.jp/schedule/detail/8423"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "フジテレビ系「クイズ＄ミリオネア」※蟹沢萌子、櫻井もも、鈴木瞳美、冨田菜々風、永田詩央里",
-                "url": "https://not-equal-me.jp/schedule/detail/8423"
+                "title": "ABSラジオ「≠ME 永田詩央里のけれけれ」※永田詩央里",
+                "url": "https://not-equal-me.jp/schedule/detail/8128"
             },
             {
                 "group": "nearly_equal",
@@ -72,6 +72,12 @@
                 "category": "メディア",
                 "title": "カンテレ・フジテレビ系「さんまのまんま 43年目突入！大新年会SP」※＝LOVE",
                 "url": "https://equal-love.jp/schedule/detail/12564"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
+                "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
+                "url": "https://not-equal-me.jp/schedule/detail/8135"
             }
         ]
     },
@@ -84,14 +90,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "ニッポン放送「日清製粉ウェルナ presents ≠ME 蟹沢萌子のごほうびラジオ 新春SP」※蟹沢萌子",
-                "url": "https://not-equal-me.jp/schedule/detail/8430"
+                "title": "日本テレビ系「１億人の大質問!?笑ってコラえて！」新春SP※櫻井もも",
+                "url": "https://not-equal-me.jp/schedule/detail/8389"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "日本テレビ系「１億人の大質問!?笑ってコラえて！」新春SP※櫻井もも",
-                "url": "https://not-equal-me.jp/schedule/detail/8389"
+                "title": "ニッポン放送「日清製粉ウェルナ presents ≠ME 蟹沢萌子のごほうびラジオ 新春SP」※蟹沢萌子",
+                "url": "https://not-equal-me.jp/schedule/detail/8430"
             },
             {
                 "group": "nearly_equal",
@@ -177,14 +183,14 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "ニッポン放送「≠MEのオールナイトニッポンGOLD」※蟹沢萌子、櫻井もも、鈴木瞳美、冨田菜々風",
-                "url": "https://not-equal-me.jp/schedule/detail/8468"
+                "title": "「月刊アニメディア2027年2月号」※尾木波菜、鈴木瞳美、永田詩央里",
+                "url": "https://not-equal-me.jp/schedule/detail/8387"
             },
             {
                 "group": "not_equal",
                 "category": "メディア",
-                "title": "「月刊アニメディア2027年2月号」※尾木波菜、鈴木瞳美、永田詩央里",
-                "url": "https://not-equal-me.jp/schedule/detail/8387"
+                "title": "ニッポン放送「≠MEのオールナイトニッポンGOLD」※蟹沢萌子、櫻井もも、鈴木瞳美、冨田菜々風",
+                "url": "https://not-equal-me.jp/schedule/detail/8468"
             },
             {
                 "group": "nearly_equal",
