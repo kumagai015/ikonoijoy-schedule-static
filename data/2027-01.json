@@ -76,8 +76,20 @@
             {
                 "group": "not_equal",
                 "category": "メディア",
+                "title": "MBSラジオ「アッパレやってまーす！〜土曜日です〜」※鈴木瞳美",
+                "url": "https://not-equal-me.jp/schedule/detail/8318"
+            },
+            {
+                "group": "not_equal",
+                "category": "メディア",
                 "title": "KBCラジオ「≠ME冨田菜々風とザ・マミィ林田のこけけ！」※冨田菜々風",
                 "url": "https://not-equal-me.jp/schedule/detail/8135"
+            },
+            {
+                "group": "nearly_equal",
+                "category": "メディア",
+                "title": "MBSラジオ「アッパレいまどき乙女！」※市原愛弓",
+                "url": "https://nearly-equal-joy.jp/schedule/detail/4331"
             }
         ]
     },
